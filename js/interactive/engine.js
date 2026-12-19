@@ -109,10 +109,11 @@ function buildSheet(sheet,opts={}){
   return uniq(raw.map(x=>fromRef(x,'unit')).filter(x=>x&&vowelCount(x.text)===1&&allowed(x,b)),x=>x.key).map(x=>x.text)
  };
  function image(w){
-  const key=w.image||(lex.get(w.key)||[]).find(x=>x.image&&gateRec(x))?.image;
+  const original=R.art?.forWord(w.record?.id,w.key);
+  const key=w.image||(lex.get(w.key)||[]).find(x=>x.image&&gateRec(x))?.image||original?.src;
   if(!mediaOk(key))return null;
   const id=key.replace(/^img\//u,'').replace(/\.svg$/iu,'');
-  const alt=R.imageMeta?.[id]?.alt||w.imageAlt||w.text;
+  const alt=R.art?.meta(key)?.alt||R.imageMeta?.[id]?.alt||w.imageAlt||w.text;
   return {id,src:key,alt};
  }
  function rank(a,b,w){const score=x=>(x.key[0]===w.key[0]?4:0)+(x.key.length===w.key.length?3:0)-(Math.abs(x.key.length-w.key.length));return harder?score(b)-score(a):score(a)-score(b)}
@@ -197,6 +198,8 @@ function buildSheet(sheet,opts={}){
  for(const b of relevant){
   const seq=API.readSequences?.build(b,{difficulty,material:byBlock.get(b.id)||[],isWord:wordLike,approveUnit:t=>allowed(fromRef(t,'unit'),b),stage:horizon});
   if(seq&&add(b,seq.type,seq.items,seq.instruction))continue;
+  const choice=API.wordChoice?.build(b,{difficulty,material:byBlock.get(b.id)||[],sheetWords:basicPool(b),sheetMaterial:all.filter(x=>allowed(x,b)),isWord:wordLike,media:image,approveUnit:t=>allowed(fromRef(t,'unit'),b)});
+  if(choice&&add(b,choice.type,choice.items,choice.instruction))continue;
   const cfg=configured(b);
   if(cfg){if(add(b,cfg.type,generate(b,cfg.type,cfg.items)))continue;
    notes.push('Задание изменилось: готовая настройка больше не подходит этому блоку.')}
@@ -223,6 +226,7 @@ function buildSheet(sheet,opts={}){
 }
 function check(item,reply){
  if(API.readSequences?.recognizes(item))return API.readSequences.check(item,reply);
+ if(API.wordChoice?.recognizes(item))return API.wordChoice.check(item,reply);
  if(!item||!seen(INSTRUCTIONS,item.type))return false;
  if(item.type===TYPES.read)return reply===true;
  if(item.type===TYPES.picture||item.type===TYPES.fill)return typeof reply==='string'&&reply===item.answerId;

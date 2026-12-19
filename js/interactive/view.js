@@ -5,14 +5,14 @@ const SVG = 'http://www.w3.org/2000/svg';
 const titles = {
   'assemble-word':'Собери слово', 'picture-to-word':'Слово к картинке',
   'fill-syllable':'Дополни слово', 'match-syllable-word':'Найди пару',
-  'strike-syllable':'Вычеркни слоги', 'read-aloud':'Читай вслух'
+  'strike-syllable':'Вычеркни слоги', 'read-aloud':'Читай вслух','add-letter':'Допиши букву','odd-one':'Найди лишнее'
 };
 const hints = {
   'assemble-word':'Прочитай слоги вслух. Послушай, как они звучат рядом.',
   'picture-to-word':'Назови предмет. С какой буквы начинается его название?',
   'fill-syllable':'Прочитай слово с каждым вариантом и послушай, что получилось.',
   'match-syllable-word':'Прочитай слог. Найди слово, которое с него начинается.',
-  'strike-syllable':'Сравни обе буквы в образце и на каждой карточке.'
+  'strike-syllable':'Сравни обе буквы в образце и на каждой карточке.','add-letter':'Назови предмет и проверь, какой буквы не хватает.','odd-one':'Сравни варианты по названному признаку.'
 };
 const phrases = ['Верно!', 'Получилось!', 'Здорово!'];
 const glyph = (tag, cls, value) => {
@@ -50,6 +50,7 @@ function image(picture) {
   const key = /^[a-z0-9][a-z0-9_-]{0,80}$/iu.test(leaf) ? leaf+'.svg' : leaf;
   const local = /^[\p{L}\d][\p{L}\d._-]{0,90}\.(?:svg|png|jpe?g|webp)$/iu.test(key) && !key.includes('..');
   const upload = src.length<6500000 && /^data:image\/(?:png|jpe?g|webp);base64,[A-Za-z0-9+/=]+$/u.test(src);
+  const owned=local?R.art?.inline(key,picture.alt):null;if(owned){area.append(owned);return area;}
   const missing = () => area.replaceChildren(glyph('figcaption','','Картинка недоступна. Можно пропустить задание.'));
   if(!local && !upload) missing();
   else {
@@ -166,9 +167,9 @@ function mount(element, plan, callbacks={}) {
   }
   function solution(item,type) {
     if(type==='assemble-word') return item.expected.join('');
-    if(type==='picture-to-word'||type==='fill-syllable'){
+    if(['picture-to-word','fill-syllable','add-letter','odd-one'].includes(type)){
       const answer=item.choices.find(c=>c.id===item.answerId)?.text || '';
-      return type==='fill-syllable'?item.parts.map(p=>p==null?answer:p).join(''):answer;
+      return ['fill-syllable','add-letter'].includes(type)?item.parts.map(p=>p==null?answer:p).join(''):answer;
     }
     if(type==='match-syllable-word') return item.pairs.map(p=>item.left.find(t=>t.id===p.leftId)?.text+' → '+item.right.find(t=>t.id===p.rightId)?.text).join(' · ');
     if(type==='strike-syllable') return item.target+' — места '+item.tiles.flatMap((tile,i)=>item.answerIds.includes(tile.id)?[i+1]:[]).join(', ')+'.';
@@ -263,7 +264,7 @@ function mount(element, plan, callbacks={}) {
       'fill-syllable':'Выбери слог для пустого места.',
       'match-syllable-word':'Нажми слог, затем слово.',
       'strike-syllable':'Нажми все такие слоги.',
-      'read-aloud':'Прочитай вслух и нажми «Прочитал».'
+      'read-aloud':'Прочитай вслух и нажми «Прочитал».','add-letter':'Вставь одну букву.','odd-one':'Выбери один лишний вариант.'
     };
     task.append(glyph('p','rw-play-instruction',instructions[type] || I.readSequences?.copy[type]?.instruction || ''));
     if(type==='assemble-word'){
@@ -290,12 +291,15 @@ function mount(element, plan, callbacks={}) {
       },null,!!outcome||order.includes(tile.id)||order.length>=item.expected.length)));
       task.append(area,bank);
       ready=order.length===item.expected.length; response=order.slice();
-    } else if(type==='picture-to-word'||type==='fill-syllable'){
-      if(type==='picture-to-word') task.append(image(item.picture));
-      else {
+    } else if(['picture-to-word','fill-syllable','add-letter','odd-one'].includes(type)){
+      if(item.picture) task.append(image(item.picture));
+      if(type==='odd-one')task.append(glyph('p','rw-play-target',item.clue));
+      if(type==='fill-syllable'||type==='add-letter') {
+        const picked=item.choices.find(t=>t.id===item.answerId)?.text;
+        const parts=outcome==='correct'?item.parts.map(p=>p??picked):item.parts;
         const display=glyph('p','rw-play-parts');
-        display.setAttribute('aria-label',item.parts.map(p=>p??'пропуск').join(' '));
-        item.parts.forEach(p=>display.append(glyph('span',p==null?'rw-play-blank':'',p==null?'…':p)));
+        display.setAttribute('aria-label',parts.map(p=>p??'пропуск').join(' '));
+        parts.forEach(p=>display.append(glyph('span',p==null?'rw-play-blank':'',p==null?'…':p)));
         task.append(display);
       }
       const choices=row('Варианты ответа');

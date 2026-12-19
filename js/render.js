@@ -42,6 +42,7 @@ function figure(d){
  const leaf=typeof name==='string' ? name.replace(/^(\.\/)?img\//,''):'';
  const ok=/^[\p{L}\d][\p{L}\d._-]{0,90}\.(?:svg|png|jpe?g|webp)$/iu.test(leaf)&&!leaf.includes('..');
  const upload=typeof name==='string'&&name.length<6500000&&/^data:image\/(?:jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/u.test(name);
+ const owned=ok?R.art?.inline(leaf,desc):null;if(owned){n.append(owned);return n}
  const missing=()=>n.replaceChildren(E('figcaption','picture-fallback','Картинка: '+desc));
  if(ok||upload){const im=E('img');im.alt=desc;im.decoding='sync';im.addEventListener('error',missing,{once:true});im.src=upload?name:'img/'+encodeURIComponent(leaf);n.append(im)}else missing();return n
 }
