@@ -1,7 +1,7 @@
 (function(R){
 'use strict';
 const U=R.util,S=R.store,E=U.el,app=document.querySelector('#app'),status=document.querySelector('#status'),ink=document.querySelector('#ink-toggle');
-let observed=null,lastRoute='',selection=new Set(),selectionKit='',active=[];
+let observed=null,lastRoute='',selection=new Set(),selectionKit='',active=[],playMount=null;
 const B=(txt,fn,cls='button')=>U.button(txt,fn,cls);
 function say(message){status.textContent=message}
 function go(...parts){const dest='#'+parts.map(encodeURIComponent).join('/');if(location.hash===dest)refresh();else location.hash=dest}
@@ -35,7 +35,7 @@ function plan(){
  table.append(caption,h,body);const wrap=E('div','table-scroll');wrap.append(table);d.append(summary,wrap);return d
 }
 function home(){
- const kits=S.listKits(),hero=head('Библиотека рабочих листов','Читаем с нуля','От первой буквы до небольшого рассказа. Откройте комплект, выберите лист и распечатайте его для занятия.');hero.classList.add('home-hero');
+ const kits=S.listKits(),hero=head('Библиотека рабочих листов','Читаем с нуля','От первой буквы до небольшого рассказа. Выберите лист, чтобы поиграть или распечатать его.');hero.classList.add('home-hero');
  const wrap=E('section','catalog'),grid=E('div','kit-grid'),search=E('input','search'),select=E('select'),letter=E('select'),tally=E('p','filter-result');search.type='search';search.placeholder='Название или буква';search.setAttribute('aria-label','Поиск комплектов');
  function option(sel,value,text){const o=E('option','',text);o.value=value;sel.append(o)}
  select.setAttribute('aria-label','Тип комплекта');option(select,'','Все комплекты');option(select,'base','Готовые');option(select,'mine','Мои');
@@ -60,7 +60,7 @@ function kitView(k){
  const c=count(k),list=E('ol','sheet-list'),printChecked=B('Печать выбранных',act(()=>R.print.run(k.sheets.filter(s=>selection.has(s.id)))));
  function update(){printChecked.disabled=!selection.size;printChecked.textContent=selection.size?'Печать выбранных ('+selection.size+')':'Печать выбранных';syncPrint(k)}
  app.append(href('← Все комплекты','home'),head('Комплект · '+c.label,k.title,k.description),
- bar(B('Печать всего комплекта',act(()=>R.print.run(k.sheets)),'button primary'),printChecked,href('Ответы и подсказки родителю','answers',k.id),B('Создать на основе',()=>startBuilder(k.id))),printNote(),list);
+ bar(B('Печать всего комплекта',act(()=>R.print.run(k.sheets)),'button primary'),printChecked,...(k.sheets.length?[href('▶ Играть','play',k.id,k.sheets.find(s=>!S.done(k.id,s.id))?.id||k.sheets[0].id)]:[]),href('Результаты','results',k.id),href('Ответы и подсказки родителю','answers',k.id),B('Создать на основе',()=>startBuilder(k.id))),printNote(),list);
  for(const s of k.sheets){const item=E('li','sheet-card'),mini=E('div','sheet-mini'),lines=E('span','mini-lines');mini.setAttribute('aria-hidden','true');
   mini.append(E('span','mini-number','№ '+s.number),E('span','mini-heading',s.title),lines);for(const b of s.blocks.filter(x=>!x.hidden&&x.visible!==false).slice(0,4))lines.append(E('span','mini-line',b.title||b.settings?.title||U.titles[b.type]||'Задание'));
   const box=E('div','sheet-card-body'),h=E('h3');h.append(href(s.title,'sheet',k.id,s.id));box.append(E('span','kind '+s.kind,'Лист '+s.number+' · '+U.kinds[s.kind]),h,E('p','',s.goal||''));
@@ -78,8 +78,51 @@ function sheetView(k,s){
  const n=k.sheets.findIndex(x=>x.id===s.id),sc=E('div','preview-scroll'),space=E('div','preview-space');
  const edit=B('Редактировать',()=>go('editor',k.id,s.id)),dup=B('Дублировать',act(()=>{const nu=S.duplicate(k.id,s.id);go('sheet',nu.kitId,nu.sheetId)}));
  const nav=bar();if(n>0)nav.append(href('← Предыдущий','sheet',k.id,k.sheets[n-1].id));nav.append(E('span','','Лист '+(n+1)+' из '+k.sheets.length));if(n+1<k.sheets.length)nav.append(href('Следующий →','sheet',k.id,k.sheets[n+1].id));
- app.append(href('← '+k.title,'kit',k.id),head(U.kinds[s.kind],s.title),nav,bar(printBar(()=>R.print.run([s])),edit,dup,cb('Пройден',S.done(k.id,s.id),v=>S.setDone(k.id,s.id,v))),printNote(),sc);
+ app.append(href('← '+k.title,'kit',k.id),head(U.kinds[s.kind],s.title),nav,bar(href('▶ Играть','play',k.id,s.id),printBar(()=>R.print.run([s])),edit,dup,cb('Пройден',S.done(k.id,s.id),v=>S.setDone(k.id,s.id,v))),printNote(),sc);
  sc.append(space);space.append(R.render.sheet(s,{interactive:true}));fitPreview(sc,space);R.print.prepare([s]);active=[s]
+}
+function playView(k,s,onlyBlockId){
+ const back=onlyBlockId?href('← К редактору','editor',k.id,s.id):href('← К листу','sheet',k.id,s.id);
+ const options=E('section','rw-play-options'), content=E('div','rw-play-container');
+ function select(label,values){const l=E('label','rw-play-option'),n=E('select');l.append(E('span','',label),n);for(const [v,t] of values){const o=E('option','',t);o.value=v;n.append(o)}return [l,n]}
+ const [difficultyLabel,difficulty]=select('Сложность',[['easy','Попроще'],['normal','Посложнее']]);
+ const [modeLabel,mode]=select('Как играть',[['solo','Самостоятельно'],['parent','Со взрослым']]);
+ const open=B('Начать занятие',start,'button primary');
+ const results=E('p','rw-play-summary');results.setAttribute('role','status');
+ const prior=S.playStats();
+ results.textContent=prior.stickers[k.id]?'★ Наклейка комплекта уже получена.':'';
+ function start(){
+  playMount?.destroy();const plan=R.interactive.plan(k.id,s.id,{difficulty:difficulty.value,mode:mode.value,onlyBlockId});
+  if(onlyBlockId)open.textContent='Начать просмотр заново';
+  else open.textContent='Начать заново';
+  const missed=new Set();let saved=false,attempts=0;
+  playMount=R.interactive.mount(content,plan,{
+    onAttempt(a){attempts++;if(!a.correct)for(const id of a.wordIds||[])missed.add(id)},
+    onComplete(summary){
+      if(onlyBlockId||saved)return;
+      saved=true;
+      try{S.finishPlay(k.id,s.id,summary,{mode:plan.mode,difficulty:plan.difficulty,attempts,mistakes:[...missed]});const stars=S.stars(k.id,s.id);results.textContent=stars?'Лучший результат: '+stars+' из 3 звёзд. ★ Наклейка комплекта.':''}
+      catch(e){tellError(e)}
+    }
+  });
+ }
+ options.append(difficultyLabel,modeLabel,open);
+ app.append(back,head('Интерактивное занятие',s.title,'Тот же материал, что и на печатном листе. '+(onlyBlockId?'В предпросмотре результат не записывается.':'Звёзды и наклейка сохраняются в этом браузере.')),options,results,content);
+ R.print.prepare([s]);active=[s];
+}
+function resultsView(k){
+ const play=S.playStats(), details=play.results[k.id]||{}, stats=count(k);
+ const earned=k.sheets.reduce((n,s)=>n+S.stars(k.id,s.id),0), problem=new Map();
+ for(const data of Object.values(details))for(const id of data.mistakes)
+  if(U.own(R.dictionary,id))problem.set(id,{text:R.dictionary[id].text,count:(problem.get(id)?.count||0)+1});
+ const panel=E('section','rw-results'), related=k.sheets.filter(s=>details[s.id]?.mistakes.length);
+ panel.append(E('h2','','Прогресс'),E('p','',stats.label+' · ★ '+earned+' звёзд'),E('p','',play.stickers[k.id]?'Наклейка первого занятия получена.':'Наклейка появится после первого занятия.'));
+ const words=E('section','rw-results');words.append(E('h2','','Слова для повторения'));
+ if(!problem.size)words.append(E('p','','Пока нет слов из ошибок. Если упражнение было только на буквы, оно не добавляет слово в список.'));
+ else {const ol=E('ul');for(const p of [...problem.values()].sort((a,b)=>b.count-a.count).slice(0,30))ol.append(E('li','',p.text));words.append(ol)}
+ if(related.length)words.append(href('Повторить лист №'+related[0].number,'play',k.id,related[0].id));
+ app.append(href('← К комплекту','kit',k.id),head('Для взрослого','Результаты',k.title),panel,words);
+ R.print.prepare([]);active=[];
 }
 function answersView(k){app.append(href('← '+k.title,'kit',k.id),head('Для взрослого','Ответы и подсказки',k.title),bar(printBar(()=>R.print.run([],k))),printNote());
  const list=E('ol','answer-list');for(const s of k.sheets){const item=E('li'),h=E('h3');h.append(href('Лист '+s.number+'. '+s.title,'sheet',k.id,s.id));item.append(h);for(const x of R.print.response(s))item.append(E('p','',x));list.append(item)}app.append(list);R.print.prepare([],k)
@@ -93,16 +136,17 @@ function guide(){app.append(href('← К комплектам','home'),head('Д�
  ['Подстройте под ребёнка','На странице листа нажмите «Редактировать». Печатайте один лист, отмеченные листы или весь комплект. Пользовательские материалы остаются в браузере: сохраните JSON для переноса.']
  ]){const s=E('section');s.append(E('h2','',t),E('p','',p));dl.append(s)}app.append(dl);R.print.prepare([])}
 function refresh(){
- if(observed){observed.disconnect();observed=null}syncInk();app.replaceChildren();status.textContent=S.warning();let parts=[];
+ if(playMount){playMount.destroy();playMount=null}if(observed){observed.disconnect();observed=null}syncInk();app.replaceChildren();status.textContent=S.warning();let parts=[];
  try{parts=location.hash.slice(1).split('/').map(decodeURIComponent)}catch{}
  const [view,id,sid]=parts,k=id?S.getKit(id):null,s=k?.sheets.find(x=>x.id===sid);
- if(view==='guide')guide();else if(view==='kit'&&k)kitView(k);else if(view==='sheet'&&s)sheetView(k,s);else if(view==='answers'&&k)answersView(k);
+ if(view==='guide')guide();else if(view==='kit'&&k)kitView(k);else if(view==='sheet'&&s)sheetView(k,s);else if(view==='answers'&&k)answersView(k);else if(view==='results'&&k)resultsView(k);
+ else if(view==='play'&&s&&R.interactive?.mount)playView(k,s,parts[3]);
  else if(view==='editor'&&s&&R.editor?.open){R.print.prepare([s]);R.editor.open(id,sid)}
  else if(view==='home'||!view||view==='app')home();else{app.append(head('Навигация','Страница недоступна','Возможно, этот локальный комплект был удалён или не импортирован.'),href('Вернуться к комплектам','home'));R.print.prepare([])}
  document.title=(app.querySelector('h1')?.textContent||'Рабочие листы')+' · Читаем с нуля';
  if(lastRoute!==location.hash){lastRoute=location.hash;window.scrollTo(0,0);app.focus({preventScroll:true})}
 }
-R.ui={openKit:k=>go('kit',k),openSheet:(k,s)=>go('sheet',k,s),openHome:()=>go('home'),refresh,say,fitPreview};
+R.ui={openKit:k=>go('kit',k),openSheet:(k,s)=>go('sheet',k,s),openHome:()=>go('home'),openPlay:(k,s,b)=>b?go('play',k,s,b):go('play',k,s),refresh,say,fitPreview};
 window.addEventListener('hashchange',refresh);window.addEventListener('rw:change',ev=>{if(ev.detail?.warning)say(ev.detail.warning)});
 refresh();
 })(window.RW);
