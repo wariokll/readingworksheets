@@ -60,3 +60,4 @@ body.ink .rw-play-image img{filter:grayscale(1)}
 .rw-results { border:1px solid #d5dacd; border-radius:1rem; margin:.8rem 0; padding:1rem; background:#fff; }
 .rw-results h2 { margin-top:0; }
 .rw-play-top { flex-wrap:wrap; }.rw-play-sound { margin-inline-start:auto; }
+.rw-play-step { font-weight:700; color:#4b6759; text-align:center; }

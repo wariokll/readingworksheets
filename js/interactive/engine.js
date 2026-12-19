@@ -183,10 +183,10 @@ function buildSheet(sheet,opts={}){
   return {type:c.type,items:Array.isArray(c.items)?c.items.slice(0,8):[]};
  }
  const activities=[],registered=new Set();
- function add(b,type,items){
+ function add(b,type,items,instruction=INSTRUCTIONS[type]){
   if(!items.length||activities.length>=6)return false;
   const key=b.id+'/'+type;if(registered.has(key))return false;
-  registered.add(key);activities.push({id:key,blockId:b.id,type,instruction:INSTRUCTIONS[type],items:items.slice(0,8)});
+  registered.add(key);activities.push({id:key,blockId:b.id,type,instruction,items:items.slice(0,8)});
   return true;
  }
  function generate(b,type,items){
@@ -195,6 +195,8 @@ function buildSheet(sheet,opts={}){
   return uniq(generated,x=>JSON.stringify([x.word?.text,x.picture?.id,x.parts||null,x.expected||null,x.target||null,x.left?.map(t=>t.text).sort(),x.right?.map(t=>t.text).sort()]));
  }
  for(const b of relevant){
+  const seq=API.readSequences?.build(b,{difficulty,material:byBlock.get(b.id)||[],isWord:wordLike,approveUnit:t=>allowed(fromRef(t,'unit'),b),stage:horizon});
+  if(seq&&add(b,seq.type,seq.items,seq.instruction))continue;
   const cfg=configured(b);
   if(cfg){if(add(b,cfg.type,generate(b,cfg.type,cfg.items)))continue;
    notes.push('Задание изменилось: готовая настройка больше не подходит этому блоку.')}
@@ -220,6 +222,7 @@ function buildSheet(sheet,opts={}){
  return {version:1,kitId:sheet.kitId,sheetId:sheet.id,difficulty,mode,activities,notes:[...new Set(notes)]};
 }
 function check(item,reply){
+ if(API.readSequences?.recognizes(item))return API.readSequences.check(item,reply);
  if(!item||!seen(INSTRUCTIONS,item.type))return false;
  if(item.type===TYPES.read)return reply===true;
  if(item.type===TYPES.picture||item.type===TYPES.fill)return typeof reply==='string'&&reply===item.answerId;

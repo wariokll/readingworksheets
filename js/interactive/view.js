@@ -229,13 +229,13 @@ function mount(element, plan, callbacks={}) {
     }
     const {a,ai,item,ii}=queue[pos];
     const type=a.type || item.type;
-    const scored=type!=='read-aloud';
+    const scored=type!=='read-aloud'&&!item.readOnly;
     let ready=false, response;
     const k=key=>()=>change(key);
     const header=glyph('header','rw-play-header');
     const met=glyph('p','rw-play-meta','Занятие '+(ai+1)+' из '+activities.length+' · Задание '+(ii+1)+' из '+a.items.length);
     const progress=glyph('progress','rw-play-progress'); progress.max=total; progress.value=pos; progress.setAttribute('aria-label','Прогресс по листу');
-    const heading=glyph('h2','rw-play-heading',titles[type] || 'Задание');heading.tabIndex=-1;heading.dataset.playKey='heading';
+    const heading=glyph('h2','rw-play-heading',titles[type] || I.readSequences?.copy[type]?.title || 'Задание');heading.tabIndex=-1;heading.dataset.playKey='heading';
     const settings=glyph('details','rw-play-settings');
     settings.open=host.dataset.settingsOpen==='true';
     settings.addEventListener('toggle',()=>{if(settings.isConnected) host.dataset.settingsOpen=String(settings.open);});
@@ -265,7 +265,7 @@ function mount(element, plan, callbacks={}) {
       'strike-syllable':'Нажми все такие слоги.',
       'read-aloud':'Прочитай вслух и нажми «Прочитал».'
     };
-    task.append(glyph('p','rw-play-instruction',instructions[type] || ''));
+    task.append(glyph('p','rw-play-instruction',instructions[type] || I.readSequences?.copy[type]?.instruction || ''));
     if(type==='assemble-word'){
       const area=row('Слоги в выбранном порядке');
       if(status==='correct') area.append(glyph('strong','rw-play-merged',solution(item,type)));
@@ -342,11 +342,12 @@ function mount(element, plan, callbacks={}) {
         },crossed,!!outcome,description+t.text,crossed?'is-struck':''));
       });
       task.append(target,choices);ready=marked.size>0;response=[...marked];
-    } else if(type==='read-aloud'){
+    } else if(!scored){
+      if(item.step&&item.totalSteps)task.append(glyph('p','rw-play-step',item.rung?'Ступенька '+item.rung+' из '+item.rungs:'Шаг '+item.step+' из '+item.totalSteps));
       task.append(glyph('p','rw-play-reader',itemText(item.tile)));
     }
     const canSpeak=sound?.enabled&&sound.speechAvailable;
-    let spoken=type==='read-aloud'?itemText(item.tile):type==='strike-syllable'?itemText(item.target):'';
+    let spoken=item.readOnly?(typeof item.spoken==='string'?item.spoken:itemText(item.tile)):type==='strike-syllable'?itemText(item.target):'';
     if(!spoken&&outcome==='correct'&&type==='assemble-word')spoken=solution(item,type);
     if(canSpeak&&spoken)task.append(button('Послушать','listen',()=>audio.speak(spoken)));
     if(hintText) task.append(glyph('p','rw-play-tip',hintText));
