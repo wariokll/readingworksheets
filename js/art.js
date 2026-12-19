@@ -8,7 +8,7 @@ const pathKey=key=>typeof key==='string'?key.replace(/^(\.\/)?img\//u,'').replac
 const lookup=new Map(), byId=new Map(), byText=new Map();
 for(const art of R.images||[]){
  if(typeof art.svg!=='string'||typeof art.id!=='string'||!/^[a-z0-9][a-z0-9_-]{0,80}$/iu.test(art.id))continue;
- lookup.set(art.id,art);byText.set(art.word,art);
+ lookup.set(art.id,art);if(!art.noWordGuess)byText.set(art.word,art);
  for(const id of art.wordIds||[])byId.set(id,art)
 }
 function safeValue(k,x) {

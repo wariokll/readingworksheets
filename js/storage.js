@@ -1,6 +1,6 @@
 (function(R){
 'use strict';
-const U=R.util, key='rw.local.v1', blank=()=>({version:1,edits:{},kits:{},progress:{},stars:{},play:{errors:{},stickers:{},rounds:0,results:{}},ink:false});
+const U=R.util, key='rw.local.v1', blank=()=>({version:1,edits:{},kits:{},progress:{},stars:{},play:{errors:{},stickers:{},rounds:0,results:{},review:{},lastTraining:null},ink:false});
 const safe=k=>typeof k==='string' && k.length>0 && k.length<=160 && !['__proto__','constructor','prototype'].includes(k);
 const obj=v=>v!==null && typeof v==='object' && !Array.isArray(v);
 const fail=()=>{throw new Error('Файл не соответствует формату «Читаем с нуля», версия 1.')};
@@ -40,10 +40,18 @@ function parse(txt){
  for(const group of Object.values(results)){
   if(!obj(group)||Object.keys(group).length>500)fail();
   for(const [sid,x] of Object.entries(group)){
-   if(!obj(x)||x.sheetId!==sid||!['solo','parent'].includes(x.mode)||!['easy','normal'].includes(x.difficulty)||!Number.isInteger(x.stars)||x.stars<0||x.stars>3||!Number.isInteger(x.attempts)||x.attempts<0||x.attempts>5000||!Array.isArray(x.mistakes)||x.mistakes.length>256||!x.mistakes.every(safe)||typeof x.completedAt!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(x.completedAt)||Number.isNaN(Date.parse(x.completedAt)))fail();
+   if(!obj(x)||x.sheetId!==sid||!['solo','parent'].includes(x.mode)||!['easy','normal'].includes(x.difficulty)||!Number.isInteger(x.stars)||x.stars<0||x.stars>3||!Number.isInteger(x.attempts)||x.attempts<0||x.attempts>5000||x.best!==undefined&&(!Number.isInteger(x.best)||x.best<x.stars||x.best>3)||!Array.isArray(x.mistakes)||x.mistakes.length>256||!x.mistakes.every(safe)||typeof x.completedAt!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(x.completedAt)||Number.isNaN(Date.parse(x.completedAt)))fail();
   }
  }
- return {version:1,edits:v.edits,kits:v.kits,progress:v.progress,stars:v.stars,play:{errors:play.errors,stickers:play.stickers,rounds:play.rounds,results},ink:v.ink};
+ const review=play.review??{};if(!obj(review)||Object.keys(review).length>500)fail();
+ const day=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/u.test(x)&&!Number.isNaN(Date.parse(x));
+ for(const rows of Object.values(review)){
+  if(!obj(rows)||Object.keys(rows).length>2000)fail();
+  for(const x of Object.values(rows))if(!obj(x)||!Number.isInteger(x.step)||x.step<0||x.step>4||!day(x.reviewedOn)||!day(x.dueOn)||![1,3,7,14,30].includes(x.days)||!safe(x.sourceSheetId))fail();
+ }
+ const lastTraining=play.lastTraining??null;
+ if(lastTraining&&(!obj(lastTraining)||!day(lastTraining.day)||lastTraining.at!==undefined&&(typeof lastTraining.at!=='string'||!Number.isFinite(Date.parse(lastTraining.at)))||lastTraining.kits!==undefined&&(!Array.isArray(lastTraining.kits)||lastTraining.kits.length>100||!lastTraining.kits.every(safe))||!Array.isArray(lastTraining.errors)||lastTraining.errors.length>100||lastTraining.errors.some(x=>!obj(x)||!safe(x.kitId)||!safe(x.sheetId)||!safe(x.wordId))))fail();
+ return {version:1,edits:v.edits,kits:v.kits,progress:v.progress,stars:v.stars,play:{errors:play.errors,stickers:play.stickers,rounds:play.rounds,results,review,lastTraining},ink:v.ink};
 }
 let state=blank(), warning='', undo=[], redo=[];
 try{const txt=localStorage.getItem(key);if(txt)state=parse(txt)}catch{warning='Не удалось прочитать сохранение. Правки можно сохранить через экспорт JSON.'}
@@ -75,6 +83,24 @@ R.store={
  setDone(k,s,v){if(!baseSheet(k,s))fail();return transaction(()=>{entry(state.progress,k)[s]=!!v})},
  setStars(k,s,v){if(!baseSheet(k,s)||!Number.isInteger(v)||v<0||v>3)fail();return transaction(()=>{entry(state.stars,k)[s]=v})},
  playStats:()=>U.clone(state.play),
+ finishTraining(entries){
+  if(!Array.isArray(entries)||!R.interactive?.training?.advanceReview)return false;
+  const now=new Date(),date=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+  const current=entries.slice(0,100).filter(x=>obj(x)&&safe(x.kitId)&&safe(x.sheetId)&&safe(x.wordId)&&U.own(R.dictionary,x.wordId)&&baseSheet(x.kitId,x.sheetId)&&typeof x.correct==='boolean');
+  if(!current.length)return false;
+  return transaction(()=>{
+   const errors=new Map();
+   for(const x of current){
+    if(!U.own(state.play.review,x.kitId)&&Object.keys(state.play.review).length>=500)continue;
+    const rows=entry(state.play.review,x.kitId);
+    if(!U.own(rows,x.wordId)&&Object.keys(rows).length>=2000)continue;
+    const next=R.interactive.training.advanceReview(rows[x.wordId],{correct:x.correct,now:date});
+    rows[x.wordId]={...next,sourceSheetId:x.sheetId};
+    if(!x.correct)errors.set(x.kitId+'/'+x.wordId,{kitId:x.kitId,sheetId:x.sheetId,wordId:x.wordId});
+   }
+   state.play.lastTraining={day:date,at:now.toISOString(),kits:[...new Set(current.map(x=>x.kitId))],errors:[...errors.values()]};
+  },false);
+ },
  finishPlay(k,s,summary,details={}){
   if(!baseSheet(k,s)||!summary||!Number.isInteger(summary.total)||summary.total<1||!Array.isArray(summary.activityStars))fail();
   const result=summary.activityStars.filter(x=>obj(x)&&Number.isInteger(x.stars)&&x.stars>=0&&x.stars<=3);
@@ -89,7 +115,7 @@ R.store={
    if(safe(k)&&(U.own(state.play.stickers,k)||Object.keys(state.play.stickers).length<500))state.play.stickers[k]=true;
    if(U.own(state.play.results,k)||Object.keys(state.play.results).length<500){
     const records=entry(state.play.results,k);
-    if(U.own(records,s)||Object.keys(records).length<500)records[s]={sheetId:s,mode:details.mode==='parent'?'parent':'solo',difficulty:details.difficulty==='normal'?'normal':'easy',stars:rating,attempts:Number.isInteger(details.attempts)?Math.max(0,Math.min(5000,details.attempts)):0,mistakes:missed,completedAt:new Date().toISOString()};
+    if(U.own(records,s)||Object.keys(records).length<500)records[s]={sheetId:s,mode:details.mode==='parent'?'parent':'solo',difficulty:details.difficulty==='normal'?'normal':'easy',stars:rating,best:Math.max(records[s]?.best??records[s]?.stars??0,rating),attempts:Number.isInteger(details.attempts)?Math.max(0,Math.min(5000,details.attempts)):0,mistakes:missed,completedAt:new Date().toISOString()};
    }
    let size=Object.keys(state.play.errors).length;
    for(const id of missed){

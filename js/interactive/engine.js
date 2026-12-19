@@ -196,12 +196,16 @@ function buildSheet(sheet,opts={}){
   return uniq(generated,x=>JSON.stringify([x.word?.text,x.picture?.id,x.parts||null,x.expected||null,x.target||null,x.left?.map(t=>t.text).sort(),x.right?.map(t=>t.text).sort()]));
  }
  for(const b of relevant){
+  const lg=API.languageGames?.build(b,{sheet,difficulty,stage:horizon,material:byBlock.get(b.id)||[],sheetWords:basicPool(b),isWord:wordLike,approveUnit:t=>allowed(fromRef(t,'unit'),b),approveText:t=>{const ts=tokens({text:t},dict,lex);return !!ts.length&&ts.every(x=>allowed(x,b))}});
+  if(lg&&add(b,lg.type,lg.items,lg.instruction))continue;
   const seq=API.readSequences?.build(b,{difficulty,material:byBlock.get(b.id)||[],isWord:wordLike,approveUnit:t=>allowed(fromRef(t,'unit'),b),stage:horizon});
   if(seq&&add(b,seq.type,seq.items,seq.instruction))continue;
   const choice=API.wordChoice?.build(b,{difficulty,material:byBlock.get(b.id)||[],sheetWords:basicPool(b),sheetMaterial:all.filter(x=>allowed(x,b)),isWord:wordLike,media:image,approveUnit:t=>allowed(fromRef(t,'unit'),b)});
   if(choice&&add(b,choice.type,choice.items,choice.instruction))continue;
   const pg=API.pictureGames?.build(b,{difficulty,material:byBlock.get(b.id)||[],sheetWords:basicPool(b),sheetMaterial:all.filter(x=>allowed(x,b)),eligibleImageWords:()=>external.filter(x=>allowed(x,b)&&image(x)),isWord:wordLike,media:image,artMeta:R.art?.meta,approveUnit:t=>allowed(fromRef(t,'unit'),b),stage:horizon}); 
   if(pg&&add(b,pg.type,pg.items,pg.instruction))continue;
+  const heard=API.listen?.build(b,{stage:horizon,difficulty,material:byBlock.get(b.id)||[],sheetMaterial:all.filter(x=>allowed(x,b)),approveUnit:t=>allowed(fromRef(t,'unit'),b),audioState:opts.audioState});
+  if(heard&&add(b,heard.type,heard.items,heard.instruction))continue;
   const cfg=configured(b);
   if(cfg){if(add(b,cfg.type,generate(b,cfg.type,cfg.items)))continue;
    notes.push('Задание изменилось: готовая настройка больше не подходит этому блоку.')}
@@ -230,6 +234,8 @@ function check(item,reply){
  if(API.readSequences?.recognizes(item))return API.readSequences.check(item,reply);
  if(API.wordChoice?.recognizes(item))return API.wordChoice.check(item,reply);
  if(API.pictureGames?.recognizes(item))return API.pictureGames.check(item,reply);
+ if(API.languageGames?.recognizes(item))return API.languageGames.check(item,reply);
+ if(API.listen?.recognizes(item))return API.listen.check(item,reply);
  if(!item||!seen(INSTRUCTIONS,item.type))return false;
  if(item.type===TYPES.read)return reply===true;
  if(item.type===TYPES.picture||item.type===TYPES.fill)return typeof reply==='string'&&reply===item.answerId;

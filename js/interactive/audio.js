@@ -9,6 +9,7 @@ function create({enabled=false}={}) {
   const Utterance=W.SpeechSynthesisUtterance;
   const listeners=new Set();
   let active=enabled===true, destroyed=false, ctx=null, voice=null, talking=null, tone=null, gain=null, revision=0;
+  let speechSettled=null;
   let effectsAvailable=typeof Audio==='function';
 
   function getState(){
@@ -29,7 +30,9 @@ function create({enabled=false}={}) {
     if(!talking) return;
     talking.onend=talking.onerror=null;
     talking=null;
+    const callback=speechSettled;speechSettled=null;
     try { synth.cancel(); } catch { /* Optional capability. */ }
+    callback?.(false);
   }
   function refresh(){
     if(destroyed)return;
@@ -104,7 +107,7 @@ function create({enabled=false}={}) {
     else play();
     return Boolean(ctx);
   }
-  function speak(text){
+  function speak(text,onSettled){
     if(destroyed||!active||typeof text!=='string') return false;
     const sample=text.trim();
     if(!sample||sample.length>120||!/[а-яё]/iu.test(sample)) return false;
@@ -117,7 +120,9 @@ function create({enabled=false}={}) {
       u.lang=voice.lang;u.rate=.83;u.volume=.72;
       stopSpeech();
       talking=u;
-      u.onend=u.onerror=()=>{if(talking===u)talking=null;};
+      speechSettled=typeof onSettled==='function'?onSettled:null;
+      const finish=ok=>{if(talking!==u)return;talking=null;const cb=speechSettled;speechSettled=null;cb?.(ok===true);};
+      u.onend=()=>finish(true);u.onerror=()=>finish(false);
       synth.speak(u);
       return true;
     } catch {stopSpeech();return false;}
