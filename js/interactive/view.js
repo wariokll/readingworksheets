@@ -220,7 +220,7 @@ function mount(element, plan, callbacks={}) {
       if(finished) {
         const stars=activityStats.reduce((n,a)=>n+resultFor(a),0);
         const completed=stats.skipped===0;
-        const summary=glyph('p','rw-play-finish',completed?'Лист пройден!':'Можно вернуться к пропущенным заданиям.');
+        const summary=glyph('p','rw-play-finish',completed?(plan.kind==='training'?'Тренировка пройдена!':'Лист пройден!'):'Можно вернуться к пропущенным заданиям.');
         if(completed) summary.prepend(prize(true));
         body.append(summary);
         if(stars>0){
