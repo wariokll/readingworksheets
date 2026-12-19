@@ -5,14 +5,14 @@ const SVG = 'http://www.w3.org/2000/svg';
 const titles = {
   'assemble-word':'Собери слово', 'picture-to-word':'Слово к картинке',
   'fill-syllable':'Дополни слово', 'match-syllable-word':'Найди пару',
-  'strike-syllable':'Вычеркни слоги', 'read-aloud':'Читай вслух','add-letter':'Допиши букву','odd-one':'Найди лишнее'
+  'strike-syllable':'Вычеркни слоги', 'read-aloud':'Читай вслух','add-letter':'Допиши букву','odd-one':'Найди лишнее','word-to-picture':'Найди картинку к слову','memory':'Найди пару'
 };
 const hints = {
   'assemble-word':'Прочитай слоги вслух. Послушай, как они звучат рядом.',
   'picture-to-word':'Назови предмет. С какой буквы начинается его название?',
   'fill-syllable':'Прочитай слово с каждым вариантом и послушай, что получилось.',
   'match-syllable-word':'Прочитай слог. Найди слово, которое с него начинается.',
-  'strike-syllable':'Сравни обе буквы в образце и на каждой карточке.','add-letter':'Назови предмет и проверь, какой буквы не хватает.','odd-one':'Сравни варианты по названному признаку.'
+  'strike-syllable':'Сравни обе буквы в образце и на каждой карточке.','add-letter':'Назови предмет и проверь, какой буквы не хватает.','odd-one':'Сравни варианты по названному признаку.','word-to-picture':'Прочитай слово ещё раз и сравни с вариантами.'
 };
 const phrases = ['Верно!', 'Получилось!', 'Здорово!'];
 const glyph = (tag, cls, value) => {
@@ -75,6 +75,7 @@ function mount(element, plan, callbacks={}) {
   const activityStats=activities.map(()=>({hinted:0,revealed:0,correct:0,skipped:0}));
   let pos=0, finished=false, destroyed=false;
   let large=false, compact=plan?.mode==='solo';
+  let memory=null, descriptions=false;
   let order=[], marked=new Set(), pairs=new Map(), awaiting=null, choice=null, tries=0, hinted=false, status='', message='', hintText='', outcome=null, confirmReveal=false;
   const live=glyph('div','sr-only');
   live.setAttribute('aria-live','polite');
@@ -120,7 +121,7 @@ function mount(element, plan, callbacks={}) {
   });
   const resultFor = ({correct,revealed,hinted})=>revealed?1:correct?(hinted?2:3):0;
   function reset() {
-    order=[];marked=new Set();pairs=new Map();awaiting=null;choice=null;tries=0;hinted=false;status='';message='';hintText='';outcome=null;confirmReveal=false;
+    memory=null;order=[];marked=new Set();pairs=new Map();awaiting=null;choice=null;tries=0;hinted=false;status='';message='';hintText='';outcome=null;confirmReveal=false;
   }
   function detail(item, response) {
     const {a}=queue[pos];
@@ -171,6 +172,7 @@ function mount(element, plan, callbacks={}) {
       const answer=item.choices.find(c=>c.id===item.answerId)?.text || '';
       return ['fill-syllable','add-letter'].includes(type)?item.parts.map(p=>p==null?answer:p).join(''):answer;
     }
+    if(type==='word-to-picture')return item.choices.find(c=>c.id===item.answerId)?.description||'';
     if(type==='match-syllable-word') return item.pairs.map(p=>item.left.find(t=>t.id===p.leftId)?.text+' → '+item.right.find(t=>t.id===p.rightId)?.text).join(' · ');
     if(type==='strike-syllable') return item.target+' — места '+item.tiles.flatMap((tile,i)=>item.answerIds.includes(tile.id)?[i+1]:[]).join(', ')+'.';
     return '';
@@ -264,10 +266,51 @@ function mount(element, plan, callbacks={}) {
       'fill-syllable':'Выбери слог для пустого места.',
       'match-syllable-word':'Нажми слог, затем слово.',
       'strike-syllable':'Нажми все такие слоги.',
-      'read-aloud':'Прочитай вслух и нажми «Прочитал».','add-letter':'Вставь одну букву.','odd-one':'Выбери один лишний вариант.'
+      'read-aloud':'Прочитай вслух и нажми «Прочитал».','add-letter':'Вставь одну букву.','odd-one':'Выбери один лишний вариант.','word-to-picture':'Прочитай слово. Выбери подходящий вариант.','memory':a.instruction
     };
     task.append(glyph('p','rw-play-instruction',instructions[type] || I.readSequences?.copy[type]?.instruction || ''));
-    if(type==='assemble-word'){
+    if(type==='word-to-picture'||type==='memory'&&item.variant==='word-picture'){
+      task.append(button(descriptions?'Показать рисунки':'Показать описания','describe',()=>{descriptions=!descriptions;render('describe');},{selected:descriptions}));
+    }
+    if(type==='word-to-picture'){
+      task.append(glyph('p','rw-play-reader',item.word.text));
+      const bank=row(descriptions?'Описания на выбор':'Картинки на выбор');
+      bank.classList.add('rw-picture-bank');
+      item.choices.forEach((card,i)=>{
+        const b=button(descriptions?card.description:'','pic-'+card.id,()=>{choice=card.id;render('pic-'+card.id)},{selected:choice===card.id,disabled:!!outcome,aria:'Вариант '+(i+1)+': '+card.description,arrow:true});
+        if(!descriptions)b.append(image(card.picture));
+        bank.append(b)
+      });
+      task.append(bank);ready=choice!==null;response=choice;
+    } else if(type==='memory'){
+      const P=I.pictureGames;
+      if(!memory)memory=P.createMemory(item);
+      const grid=row('Карточки мемори');grid.classList.add('rw-memory-grid');
+      task.append(glyph('p','rw-memory-progress','Найдено пар: '+memory.matched.length/2+' из '+item.pairCount));
+      item.cards.forEach(card=>{
+        const display=P.cardView(item,memory,card.id,descriptions?'descriptions':'images');
+        const closed=display.status==='closed';
+        const b=button(closed?'?':display.visibleText,'memory-'+card.id,()=>{
+          const result=P.flipMemory(item,memory,card.id);memory=result.state;
+          if(result.outcome==='ignored')return;
+          if(result.outcome==='mismatch'){
+            hinted=true;status='help';message='Это разные карточки. Закрой их и попробуй снова.';audio?.cue('retry');
+            const words=memory.open.flatMap(id=>item.cards.find(c=>c.id===id)?.wordId||[]);
+            callbacks.onAttempt?.({...detail(item),wordIds:words,correct:false});
+            cue(message);render('close-pair');return
+          }
+          if(result.outcome==='complete'){status='correct';message='Все пары найдены!';audio?.cue('correct');record('correct',item);cue(message);render('next');return}
+          if(result.outcome==='match'){status='correct';message='Пара найдена!';audio?.cue('correct');cue(message)}
+          else {status='';message=''}
+          const next=item.cards.find(c=>!memory.matched.includes(c.id)&&!memory.open.includes(c.id));
+          render(next?'memory-'+next.id:'next');
+        },{klass:'rw-memory-card',aria:display.label,arrow:true,disabled:!closed||memory.waiting||!!outcome});
+        if(!closed&&display.picture)b.append(image(display.picture));
+        if(!closed&&display.status==='matched')b.append(glyph('span','rw-memory-mark','✓'));
+        grid.append(b)
+      });
+      task.append(grid)
+    } else if(type==='assemble-word'){
       const area=row('Слоги в выбранном порядке');
       if(status==='correct') area.append(glyph('strong','rw-play-merged',solution(item,type)));
       else {
@@ -359,7 +402,10 @@ function mount(element, plan, callbacks={}) {
     const controls=glyph('div','rw-play-controls');
     if(outcome) controls.append(button(pos===total-1?'Завершить':'Дальше','next',next,{klass:'primary'}));
     else {
-      if(!scored) controls.append(button('Прочитал','read',()=>{record('read',item); next();},{klass:'primary'}));
+      if(type==='memory'){
+        if(memory?.waiting)controls.append(button('Закрыть две карточки','close-pair',()=>{memory=I.pictureGames.closeMemory(memory);status='';message='';const next=item.cards.find(c=>!memory.matched.includes(c.id));render('memory-'+next.id);},{klass:'primary'}));
+      }
+      else if(!scored) controls.append(button('Прочитал','read',()=>{record('read',item); next();},{klass:'primary'}));
       else {
         controls.append(button('Проверить','check',()=>checked(type,a,item,response),{disabled:!ready,klass:'primary'}));
         if((mode==='parent'||tries>=2) && hints[type] && !hinted) controls.append(button('Подсказка','hint',()=>showHint('check',a,item,type)));

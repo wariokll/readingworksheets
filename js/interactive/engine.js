@@ -200,6 +200,8 @@ function buildSheet(sheet,opts={}){
   if(seq&&add(b,seq.type,seq.items,seq.instruction))continue;
   const choice=API.wordChoice?.build(b,{difficulty,material:byBlock.get(b.id)||[],sheetWords:basicPool(b),sheetMaterial:all.filter(x=>allowed(x,b)),isWord:wordLike,media:image,approveUnit:t=>allowed(fromRef(t,'unit'),b)});
   if(choice&&add(b,choice.type,choice.items,choice.instruction))continue;
+  const pg=API.pictureGames?.build(b,{difficulty,material:byBlock.get(b.id)||[],sheetWords:basicPool(b),sheetMaterial:all.filter(x=>allowed(x,b)),eligibleImageWords:()=>external.filter(x=>allowed(x,b)&&image(x)),isWord:wordLike,media:image,artMeta:R.art?.meta,approveUnit:t=>allowed(fromRef(t,'unit'),b),stage:horizon}); 
+  if(pg&&add(b,pg.type,pg.items,pg.instruction))continue;
   const cfg=configured(b);
   if(cfg){if(add(b,cfg.type,generate(b,cfg.type,cfg.items)))continue;
    notes.push('Задание изменилось: готовая настройка больше не подходит этому блоку.')}
@@ -227,6 +229,7 @@ function buildSheet(sheet,opts={}){
 function check(item,reply){
  if(API.readSequences?.recognizes(item))return API.readSequences.check(item,reply);
  if(API.wordChoice?.recognizes(item))return API.wordChoice.check(item,reply);
+ if(API.pictureGames?.recognizes(item))return API.pictureGames.check(item,reply);
  if(!item||!seen(INSTRUCTIONS,item.type))return false;
  if(item.type===TYPES.read)return reply===true;
  if(item.type===TYPES.picture||item.type===TYPES.fill)return typeof reply==='string'&&reply===item.answerId;

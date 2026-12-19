@@ -61,3 +61,10 @@ body.ink .rw-play-image img{filter:grayscale(1)}
 .rw-results h2 { margin-top:0; }
 .rw-play-top { flex-wrap:wrap; }.rw-play-sound { margin-inline-start:auto; }
 .rw-play-step { font-weight:700; color:#4b6759; text-align:center; }
+.rw-picture-bank,.rw-memory-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
+.rw-picture-bank button,.rw-memory-card { min-width:0; width:100%; min-height:72px; white-space:normal; overflow-wrap:anywhere; }
+.rw-memory-card .rw-play-image,.rw-picture-bank .rw-play-image { margin:0; padding:.2rem; background:transparent; min-height:0; }
+.rw-memory-grid .rw-play-image > svg,.rw-memory-grid .rw-play-image > img { height:54px; }
+.rw-memory-card:disabled { opacity:1; }
+.rw-memory-mark { margin-inline-start:.35rem; color:#255c42; font-size:1.13em; }
+.rw-memory-progress { text-align:center; font-weight:700; color:#466050; }
