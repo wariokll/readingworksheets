@@ -1,0 +1,3078 @@
+{
+  "schema": 1,
+  "policy": "Только методический индекс. Слова не открываются в генераторе через эту карту. Ссылки text-only используют прежний объект только при подтверждённом смысле.",
+  "counts": {
+    "dictionaryEntries": 738,
+    "uniqueForms": 580,
+    "baseImages": 140,
+    "originalSeriesImages": 130,
+    "previousImages": 10,
+    "contextLinks": 44,
+    "contextOnly": 114,
+    "other": 282
+  },
+  "base": [
+    {
+      "word": "лама",
+      "wordIds": [
+        "s-лама",
+        "early-лама"
+      ],
+      "imageId": "llama",
+      "src": "img/llama.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "луна",
+      "wordIds": [
+        "s-луна",
+        "early-луна",
+        "later-луна"
+      ],
+      "imageId": "moon",
+      "src": "img/moon.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "нора",
+      "wordIds": [
+        "s-нора",
+        "early-нора"
+      ],
+      "imageId": "burrow",
+      "src": "img/burrow.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "сани",
+      "wordIds": [
+        "s-сани",
+        "mid-сани",
+        "later-сани"
+      ],
+      "imageId": "sled",
+      "src": "img/sled.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "розы",
+      "wordIds": [
+        "s-розы",
+        "mid-розы"
+      ],
+      "imageId": "roses",
+      "src": "img/roses.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "лиса",
+      "wordIds": [
+        "s-лиса",
+        "mid-лиса"
+      ],
+      "imageId": "fox",
+      "src": "img/fox.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "ваза",
+      "wordIds": [
+        "s-ваза",
+        "mid-ваза"
+      ],
+      "imageId": "vase",
+      "src": "img/vase.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "ива",
+      "wordIds": [
+        "s-ива",
+        "mid-ива"
+      ],
+      "imageId": "willow",
+      "src": "img/willow.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "ивы",
+      "wordIds": [
+        "mid-ивы"
+      ],
+      "imageId": "willow-grove",
+      "src": "img/willow-grove.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "сова",
+      "wordIds": [
+        "s-сова",
+        "mid-сова"
+      ],
+      "imageId": "owl",
+      "src": "img/owl.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "совы",
+      "wordIds": [
+        "s-совы"
+      ],
+      "imageId": "owl-pair",
+      "src": "img/owl-pair.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "дыни",
+      "wordIds": [
+        "s-дыни",
+        "mid-дыни"
+      ],
+      "imageId": "melons",
+      "src": "img/melons.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "нога",
+      "wordIds": [
+        "s-нога",
+        "mid-нога"
+      ],
+      "imageId": "leg",
+      "src": "img/leg.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "ноги",
+      "wordIds": [
+        "mid-ноги"
+      ],
+      "imageId": "two-legs",
+      "src": "img/two-legs.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "рука",
+      "wordIds": [
+        "s-рука",
+        "mid-рука"
+      ],
+      "imageId": "hand",
+      "src": "img/hand.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "губы",
+      "wordIds": [
+        "s-губы",
+        "mid-губы"
+      ],
+      "imageId": "lips",
+      "src": "img/lips.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "муха",
+      "wordIds": [
+        "s-муха",
+        "mid-муха"
+      ],
+      "imageId": "fly",
+      "src": "img/fly.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "мухи",
+      "wordIds": [
+        "mid-мухи"
+      ],
+      "imageId": "two-flies",
+      "src": "img/two-flies.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "ухо",
+      "wordIds": [
+        "s-ухо",
+        "mid-ухо"
+      ],
+      "imageId": "ear",
+      "src": "img/ear.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "дом",
+      "wordIds": [
+        "s-дом",
+        "mid-дом",
+        "later-дом"
+      ],
+      "imageId": "house",
+      "src": "img/house.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "сом",
+      "wordIds": [
+        "s-сом",
+        "mid-сом"
+      ],
+      "imageId": "catfish",
+      "src": "img/catfish.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "мак",
+      "wordIds": [
+        "s-мак",
+        "mid-мак",
+        "later-мак"
+      ],
+      "imageId": "poppy",
+      "src": "img/poppy.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "кот",
+      "wordIds": [
+        "s-кот",
+        "mid-кот",
+        "later-кот"
+      ],
+      "imageId": "cat",
+      "src": "img/cat.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "нос",
+      "wordIds": [
+        "s-нос",
+        "mid-нос",
+        "later-нос"
+      ],
+      "imageId": "nose",
+      "src": "img/nose.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "сыр",
+      "wordIds": [
+        "s-сыр"
+      ],
+      "imageId": "cheese",
+      "src": "img/cheese.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "рак",
+      "wordIds": [
+        "s-рак",
+        "mid-рак"
+      ],
+      "imageId": "crayfish",
+      "src": "img/crayfish.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "суп",
+      "wordIds": [
+        "s-суп",
+        "later-суп"
+      ],
+      "imageId": "soup",
+      "src": "img/soup.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "кит",
+      "wordIds": [
+        "s-кит"
+      ],
+      "imageId": "whale",
+      "src": "img/whale.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "лимон",
+      "wordIds": [
+        "s-лимон",
+        "mid-лимон"
+      ],
+      "imageId": "lemon",
+      "src": "img/lemon.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "банан",
+      "wordIds": [
+        "s-банан",
+        "mid-банан"
+      ],
+      "imageId": "banana",
+      "src": "img/banana.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "диван",
+      "wordIds": [
+        "s-диван",
+        "mid-диван"
+      ],
+      "imageId": "sofa",
+      "src": "img/sofa.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "вагон",
+      "wordIds": [
+        "s-вагон",
+        "mid-вагон",
+        "later-вагон"
+      ],
+      "imageId": "railcar",
+      "src": "img/railcar.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "бутон",
+      "wordIds": [
+        "s-бутон",
+        "mid-бутон"
+      ],
+      "imageId": "bud",
+      "src": "img/bud.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "стол",
+      "wordIds": [
+        "s-стол",
+        "mid-стол",
+        "later-стол"
+      ],
+      "imageId": "table",
+      "src": "img/table.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "слон",
+      "wordIds": [
+        "s-слон",
+        "mid-слон"
+      ],
+      "imageId": "elephant",
+      "src": "img/elephant.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "слива",
+      "wordIds": [
+        "s-слива"
+      ],
+      "imageId": "plum",
+      "src": "img/plum.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "сумка",
+      "wordIds": [
+        "s-сумка",
+        "mid-сумка",
+        "later-сумка"
+      ],
+      "imageId": "bag",
+      "src": "img/bag.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "лампа",
+      "wordIds": [
+        "s-лампа",
+        "mid-лампа"
+      ],
+      "imageId": "lamp",
+      "src": "img/lamp.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "булка",
+      "wordIds": [
+        "s-булка",
+        "mid-булка"
+      ],
+      "imageId": "bun",
+      "src": "img/bun.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "полка",
+      "wordIds": [
+        "s-полка",
+        "mid-полка"
+      ],
+      "imageId": "shelf",
+      "src": "img/shelf.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "банка",
+      "wordIds": [
+        "s-банка",
+        "mid-банка"
+      ],
+      "imageId": "jar",
+      "src": "img/jar.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "мост",
+      "wordIds": [
+        "s-мост",
+        "mid-мост",
+        "later-мост"
+      ],
+      "imageId": "bridge",
+      "src": "img/bridge.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "куст",
+      "wordIds": [
+        "s-куст",
+        "mid-куст",
+        "later-куст"
+      ],
+      "imageId": "bush",
+      "src": "img/bush.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "лист",
+      "wordIds": [
+        "s-лист",
+        "mid-лист",
+        "later-лист"
+      ],
+      "imageId": "leaf",
+      "src": "img/leaf.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "торт",
+      "wordIds": [
+        "s-торт",
+        "mid-торт"
+      ],
+      "imageId": "cake",
+      "src": "img/cake.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "бант",
+      "wordIds": [
+        "s-бант",
+        "mid-бант"
+      ],
+      "imageId": "bow",
+      "src": "img/bow.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "хвост",
+      "wordIds": [
+        "s-хвост",
+        "mid-хвост"
+      ],
+      "imageId": "animal-tail",
+      "src": "img/animal-tail.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "лес",
+      "wordIds": [
+        "s-лес",
+        "mid-лес"
+      ],
+      "imageId": "forest",
+      "src": "img/forest.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "мел",
+      "wordIds": [
+        "s-мел",
+        "mid-мел"
+      ],
+      "imageId": "chalk",
+      "src": "img/chalk.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "лев",
+      "wordIds": [
+        "s-лев",
+        "mid-лев"
+      ],
+      "imageId": "lion",
+      "src": "img/lion.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "берёза",
+      "wordIds": [
+        "s-берёза",
+        "mid-берёза"
+      ],
+      "imageId": "birch",
+      "src": "img/birch.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "юла",
+      "wordIds": [
+        "s-юла",
+        "mid-юла"
+      ],
+      "imageId": "spinning-top",
+      "src": "img/spinning-top.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "салют",
+      "wordIds": [
+        "s-салют",
+        "mid-салют"
+      ],
+      "imageId": "fireworks",
+      "src": "img/fireworks.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "яма",
+      "wordIds": [
+        "s-яма",
+        "mid-яма"
+      ],
+      "imageId": "hole",
+      "src": "img/hole.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "ямы",
+      "wordIds": [
+        "mid-ямы"
+      ],
+      "imageId": "two-holes",
+      "src": "img/two-holes.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "рябина",
+      "wordIds": [
+        "s-рябина",
+        "mid-рябина"
+      ],
+      "imageId": "rowan",
+      "src": "img/rowan.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "конь",
+      "wordIds": [
+        "s-конь",
+        "mid-конь"
+      ],
+      "imageId": "horse",
+      "src": "img/horse.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "гусь",
+      "wordIds": [
+        "s-гусь",
+        "mid-гусь"
+      ],
+      "imageId": "goose",
+      "src": "img/goose.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "ёж",
+      "wordIds": [
+        "s-ёж"
+      ],
+      "imageId": "hedgehog",
+      "src": "img/hedgehog.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "лужа",
+      "wordIds": [
+        "s-лужа",
+        "later-лужа"
+      ],
+      "imageId": "puddle",
+      "src": "img/puddle.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "лужи",
+      "wordIds": [
+        "later-лужи"
+      ],
+      "imageId": "puddles",
+      "src": "img/puddles.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "шапка",
+      "wordIds": [
+        "s-шапка",
+        "later-шапка"
+      ],
+      "imageId": "winter-hat",
+      "src": "img/winter-hat.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "мяч",
+      "wordIds": [
+        "s-мяч",
+        "later-мяч"
+      ],
+      "imageId": "game-ball",
+      "src": "img/game-ball.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "плащ",
+      "wordIds": [
+        "s-плащ",
+        "later-плащ"
+      ],
+      "imageId": "raincoat",
+      "src": "img/raincoat.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "щит",
+      "wordIds": [
+        "s-щит"
+      ],
+      "imageId": "shield",
+      "src": "img/shield.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "цепь",
+      "wordIds": [
+        "s-цепь"
+      ],
+      "imageId": "chain-links",
+      "src": "img/chain-links.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "лицо",
+      "wordIds": [
+        "s-лицо",
+        "later-лицо"
+      ],
+      "imageId": "face",
+      "src": "img/face.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "зайка",
+      "wordIds": [
+        "s-зайка"
+      ],
+      "imageId": "bunny",
+      "src": "img/bunny.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "жираф",
+      "wordIds": [
+        "s-жираф"
+      ],
+      "imageId": "giraffe",
+      "src": "img/giraffe.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "мыши",
+      "wordIds": [
+        "s-мыши"
+      ],
+      "imageId": "mice",
+      "src": "img/mice.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "ежи",
+      "wordIds": [
+        "s-ежи",
+        "later-ежи"
+      ],
+      "imageId": "hedgehogs",
+      "src": "img/hedgehogs.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "лыжи",
+      "wordIds": [
+        "s-лыжи",
+        "later-лыжи"
+      ],
+      "imageId": "skis",
+      "src": "img/skis.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "чашка",
+      "wordIds": [
+        "s-чашка",
+        "later-чашка"
+      ],
+      "imageId": "cup",
+      "src": "img/cup.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "чашки",
+      "wordIds": [
+        "later-чашки"
+      ],
+      "imageId": "two-cups",
+      "src": "img/two-cups.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "часы",
+      "wordIds": [
+        "s-часы"
+      ],
+      "imageId": "wall-clock",
+      "src": "img/wall-clock.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "чайник",
+      "wordIds": [
+        "s-чайник"
+      ],
+      "imageId": "kettle",
+      "src": "img/kettle.svg",
+      "registry": "img/index.js"
+    },
+    {
+      "word": "чулок",
+      "wordIds": [
+        "s-чулок",
+        "later-чулок"
+      ],
+      "imageId": "stocking",
+      "src": "img/stocking.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "фара",
+      "wordIds": [
+        "mid-фара"
+      ],
+      "imageId": "headlamp",
+      "src": "img/headlamp.svg",
+      "registry": "img-series2.js"
+    },
+    {
+      "word": "бусы",
+      "wordIds": [
+        "mid-бусы"
+      ],
+      "imageId": "necklace",
+      "src": "img/necklace.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "ноты",
+      "wordIds": [
+        "mid-ноты"
+      ],
+      "imageId": "notes",
+      "src": "img/notes.svg",
+      "registry": "img-early.js"
+    },
+    {
+      "word": "хобот",
+      "wordIds": [
+        "mid-хобот"
+      ],
+      "imageId": "trunk-tip",
+      "src": "img/trunk-tip.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "жук",
+      "wordIds": [
+        "later-жук"
+      ],
+      "imageId": "beetle",
+      "src": "img/beetle.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "жаба",
+      "wordIds": [
+        "later-жаба"
+      ],
+      "imageId": "toad",
+      "src": "img/toad.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "шуба",
+      "wordIds": [
+        "later-шуба"
+      ],
+      "imageId": "fur-coat",
+      "src": "img/fur-coat.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "окна",
+      "wordIds": [
+        "later-окна"
+      ],
+      "imageId": "two-windows",
+      "src": "img/two-windows.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "ключ",
+      "wordIds": [
+        "later-ключ"
+      ],
+      "imageId": "door-key",
+      "src": "img/door-key.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "щётка",
+      "wordIds": [
+        "later-щётка"
+      ],
+      "imageId": "toothbrush",
+      "src": "img/toothbrush.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "ложка",
+      "wordIds": [
+        "later-ложка"
+      ],
+      "imageId": "spoon",
+      "src": "img/spoon.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "овца",
+      "wordIds": [
+        "later-овца"
+      ],
+      "imageId": "sheep",
+      "src": "img/sheep.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "кольцо",
+      "wordIds": [
+        "later-кольцо"
+      ],
+      "imageId": "ring",
+      "src": "img/ring.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "рот",
+      "wordIds": [
+        "later-рот"
+      ],
+      "imageId": "mouth",
+      "src": "img/mouth.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "ручей",
+      "wordIds": [
+        "later-ручей"
+      ],
+      "imageId": "stream",
+      "src": "img/stream.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "шишки",
+      "wordIds": [
+        "later-шишки"
+      ],
+      "imageId": "cones",
+      "src": "img/cones.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "сосны",
+      "wordIds": [
+        "later-сосны"
+      ],
+      "imageId": "pines",
+      "src": "img/pines.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "туча",
+      "wordIds": [
+        "later-туча"
+      ],
+      "imageId": "raincloud",
+      "src": "img/raincloud.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "двери",
+      "wordIds": [
+        "later-двери"
+      ],
+      "imageId": "two-doors",
+      "src": "img/two-doors.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "куклы",
+      "wordIds": [
+        "later-куклы"
+      ],
+      "imageId": "dolls",
+      "src": "img/dolls.svg",
+      "registry": "img-series5a.js"
+    },
+    {
+      "word": "рюкзак",
+      "wordIds": [
+        "later-рюкзак"
+      ],
+      "imageId": "backpack",
+      "src": "img/backpack.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "пёс",
+      "wordIds": [
+        "later-пёс"
+      ],
+      "imageId": "dog",
+      "src": "img/dog.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "утка",
+      "wordIds": [
+        "later-утка"
+      ],
+      "imageId": "duck",
+      "src": "img/duck.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "шарф",
+      "wordIds": [
+        "later-шарф"
+      ],
+      "imageId": "scarf",
+      "src": "img/scarf.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "крюк",
+      "wordIds": [
+        "later-крюк"
+      ],
+      "imageId": "metal-hook",
+      "src": "img/metal-hook.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "вешалка",
+      "wordIds": [
+        "later-вешалка"
+      ],
+      "imageId": "hanger",
+      "src": "img/hanger.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "цветок",
+      "wordIds": [
+        "later-цветок"
+      ],
+      "imageId": "flower",
+      "src": "img/flower.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "окно",
+      "wordIds": [
+        "later-окно"
+      ],
+      "imageId": "window",
+      "src": "img/window.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "лейка",
+      "wordIds": [
+        "later-лейка"
+      ],
+      "imageId": "watering-can",
+      "src": "img/watering-can.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "веник",
+      "wordIds": [
+        "later-веник"
+      ],
+      "imageId": "twig-broom",
+      "src": "img/twig-broom.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "полено",
+      "wordIds": [
+        "later-полено"
+      ],
+      "imageId": "log",
+      "src": "img/log.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "бубен",
+      "wordIds": [
+        "later-бубен"
+      ],
+      "imageId": "tambourine",
+      "src": "img/tambourine.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "кораблик",
+      "wordIds": [
+        "later-кораблик"
+      ],
+      "imageId": "paper-boat",
+      "src": "img/paper-boat.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "ведро",
+      "wordIds": [
+        "later-ведро"
+      ],
+      "imageId": "bucket",
+      "src": "img/bucket.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "орех",
+      "wordIds": [
+        "later-орех"
+      ],
+      "imageId": "walnut",
+      "src": "img/walnut.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "ветка",
+      "wordIds": [
+        "later-ветка"
+      ],
+      "imageId": "branch",
+      "src": "img/branch.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "дождь",
+      "wordIds": [
+        "later-дождь"
+      ],
+      "imageId": "rainfall",
+      "src": "img/rainfall.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "камень",
+      "wordIds": [
+        "later-камень"
+      ],
+      "imageId": "stone",
+      "src": "img/stone.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "доска",
+      "wordIds": [
+        "later-доска"
+      ],
+      "imageId": "wood-plank",
+      "src": "img/wood-plank.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "кувшин",
+      "wordIds": [
+        "later-кувшин"
+      ],
+      "imageId": "pitcher",
+      "src": "img/pitcher.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "стакан",
+      "wordIds": [
+        "later-стакан"
+      ],
+      "imageId": "drinking-glass",
+      "src": "img/drinking-glass.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "стул",
+      "wordIds": [
+        "later-стул"
+      ],
+      "imageId": "chair",
+      "src": "img/chair.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "поезд",
+      "wordIds": [
+        "later-поезд"
+      ],
+      "imageId": "train",
+      "src": "img/train.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "мишка",
+      "wordIds": [
+        "later-мишка"
+      ],
+      "imageId": "teddy",
+      "src": "img/teddy.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "кукла",
+      "wordIds": [
+        "later-кукла"
+      ],
+      "imageId": "doll",
+      "src": "img/doll.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "стулья",
+      "wordIds": [
+        "later-стулья"
+      ],
+      "imageId": "two-chairs",
+      "src": "img/two-chairs.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "карман",
+      "wordIds": [
+        "later-карман"
+      ],
+      "imageId": "pocket",
+      "src": "img/pocket.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "колокольчик",
+      "wordIds": [
+        "later-колокольчик"
+      ],
+      "imageId": "little-bell",
+      "src": "img/little-bell.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "зерно",
+      "wordIds": [
+        "later-зерно"
+      ],
+      "imageId": "kernel",
+      "src": "img/kernel.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "росток",
+      "wordIds": [
+        "later-росток"
+      ],
+      "imageId": "sprout",
+      "src": "img/sprout.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "лапы",
+      "wordIds": [
+        "later-лапы"
+      ],
+      "imageId": "animal-paws",
+      "src": "img/animal-paws.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "забор",
+      "wordIds": [
+        "later-забор"
+      ],
+      "imageId": "fence",
+      "src": "img/fence.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "кошка",
+      "wordIds": [
+        "later-кошка"
+      ],
+      "imageId": "house-cat",
+      "src": "img/house-cat.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "сорока",
+      "wordIds": [
+        "later-сорока"
+      ],
+      "imageId": "magpie",
+      "src": "img/magpie.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "следы",
+      "wordIds": [
+        "later-следы"
+      ],
+      "imageId": "pawprints",
+      "src": "img/pawprints.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "тропа",
+      "wordIds": [
+        "later-тропа"
+      ],
+      "imageId": "footpath",
+      "src": "img/footpath.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "дверь",
+      "wordIds": [
+        "later-дверь"
+      ],
+      "imageId": "door",
+      "src": "img/door.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "стрелка",
+      "wordIds": [
+        "later-стрелка"
+      ],
+      "imageId": "direction-arrow",
+      "src": "img/direction-arrow.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "стрелки",
+      "wordIds": [
+        "later-стрелки"
+      ],
+      "imageId": "arrows",
+      "src": "img/arrows.svg",
+      "registry": "img-series5b.js"
+    },
+    {
+      "word": "корзина",
+      "wordIds": [
+        "later-корзина"
+      ],
+      "imageId": "basket",
+      "src": "img/basket.svg",
+      "registry": "img-series3.js"
+    },
+    {
+      "word": "груши",
+      "wordIds": [
+        "later-груши"
+      ],
+      "imageId": "pears",
+      "src": "img/pears.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "плотик",
+      "wordIds": [
+        "later-плотик"
+      ],
+      "imageId": "little-raft",
+      "src": "img/little-raft.svg",
+      "registry": "img-series4.js"
+    },
+    {
+      "word": "парус",
+      "wordIds": [
+        "later-парус"
+      ],
+      "imageId": "sail",
+      "src": "img/sail.svg",
+      "registry": "img-series3.js"
+    }
+  ],
+  "forms": [
+    {
+      "word": "санки",
+      "wordIds": [
+        "later-санки"
+      ],
+      "baseWord": "сани",
+      "baseWordIds": [
+        "s-сани",
+        "mid-сани",
+        "later-сани"
+      ],
+      "imageId": "sled",
+      "src": "img/sled.svg",
+      "use": "text-only",
+      "condition": "Те же детские сани; не проверять выбор синонима по одному изображению."
+    },
+    {
+      "word": "мака",
+      "wordIds": [
+        "mid-мака"
+      ],
+      "baseWord": "мак",
+      "baseWordIds": [
+        "s-мак",
+        "mid-мак",
+        "later-мак"
+      ],
+      "imageId": "poppy",
+      "src": "img/poppy.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "маке",
+      "wordIds": [
+        "later-маке"
+      ],
+      "baseWord": "мак",
+      "baseWordIds": [
+        "s-мак",
+        "mid-мак",
+        "later-мак"
+      ],
+      "imageId": "poppy",
+      "src": "img/poppy.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "кота",
+      "wordIds": [
+        "mid-кота",
+        "later-кота"
+      ],
+      "baseWord": "кот",
+      "baseWordIds": [
+        "s-кот",
+        "mid-кот",
+        "later-кот"
+      ],
+      "imageId": "cat",
+      "src": "img/cat.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "стола",
+      "wordIds": [
+        "mid-стола"
+      ],
+      "baseWord": "стол",
+      "baseWordIds": [
+        "s-стол",
+        "mid-стол",
+        "later-стол"
+      ],
+      "imageId": "table",
+      "src": "img/table.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "столе",
+      "wordIds": [
+        "later-столе"
+      ],
+      "baseWord": "стол",
+      "baseWordIds": [
+        "s-стол",
+        "mid-стол",
+        "later-стол"
+      ],
+      "imageId": "table",
+      "src": "img/table.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "столом",
+      "wordIds": [
+        "later-столом"
+      ],
+      "baseWord": "стол",
+      "baseWordIds": [
+        "s-стол",
+        "mid-стол",
+        "later-стол"
+      ],
+      "imageId": "table",
+      "src": "img/table.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "слона",
+      "wordIds": [
+        "mid-слона"
+      ],
+      "baseWord": "слон",
+      "baseWordIds": [
+        "s-слон",
+        "mid-слон"
+      ],
+      "imageId": "elephant",
+      "src": "img/elephant.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "сумку",
+      "wordIds": [
+        "later-сумку"
+      ],
+      "baseWord": "сумка",
+      "baseWordIds": [
+        "s-сумка",
+        "mid-сумка",
+        "later-сумка"
+      ],
+      "imageId": "bag",
+      "src": "img/bag.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "полке",
+      "wordIds": [
+        "later-полке"
+      ],
+      "baseWord": "полка",
+      "baseWordIds": [
+        "s-полка",
+        "mid-полка"
+      ],
+      "imageId": "shelf",
+      "src": "img/shelf.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "моста",
+      "wordIds": [
+        "mid-моста"
+      ],
+      "baseWord": "мост",
+      "baseWordIds": [
+        "s-мост",
+        "mid-мост",
+        "later-мост"
+      ],
+      "imageId": "bridge",
+      "src": "img/bridge.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "мосту",
+      "wordIds": [
+        "later-мосту"
+      ],
+      "baseWord": "мост",
+      "baseWordIds": [
+        "s-мост",
+        "mid-мост",
+        "later-мост"
+      ],
+      "imageId": "bridge",
+      "src": "img/bridge.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "кусту",
+      "wordIds": [
+        "mid-кусту",
+        "later-кусту"
+      ],
+      "baseWord": "куст",
+      "baseWordIds": [
+        "s-куст",
+        "mid-куст",
+        "later-куст"
+      ],
+      "imageId": "bush",
+      "src": "img/bush.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "кустом",
+      "wordIds": [
+        "later-кустом"
+      ],
+      "baseWord": "куст",
+      "baseWordIds": [
+        "s-куст",
+        "mid-куст",
+        "later-куст"
+      ],
+      "imageId": "bush",
+      "src": "img/bush.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "листа",
+      "wordIds": [
+        "later-листа"
+      ],
+      "baseWord": "лист",
+      "baseWordIds": [
+        "s-лист",
+        "mid-лист",
+        "later-лист"
+      ],
+      "imageId": "leaf",
+      "src": "img/leaf.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "листом",
+      "wordIds": [
+        "later-листом"
+      ],
+      "baseWord": "лист",
+      "baseWordIds": [
+        "s-лист",
+        "mid-лист",
+        "later-лист"
+      ],
+      "imageId": "leaf",
+      "src": "img/leaf.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "листок",
+      "wordIds": [
+        "later-листок"
+      ],
+      "baseWord": "лист",
+      "baseWordIds": [
+        "s-лист",
+        "mid-лист",
+        "later-лист"
+      ],
+      "imageId": "leaf",
+      "src": "img/leaf.svg",
+      "use": "text-only",
+      "condition": "Только лист растения; исключить значение «лист бумаги»."
+    },
+    {
+      "word": "мелок",
+      "wordIds": [
+        "later-мелок"
+      ],
+      "baseWord": "мел",
+      "baseWordIds": [
+        "s-мел",
+        "mid-мел"
+      ],
+      "imageId": "chalk",
+      "src": "img/chalk.svg",
+      "use": "text-only",
+      "condition": "Только кусочек мела для доски; исключить восковой мелок."
+    },
+    {
+      "word": "юлу",
+      "wordIds": [
+        "mid-юлу"
+      ],
+      "baseWord": "юла",
+      "baseWordIds": [
+        "s-юла",
+        "mid-юла"
+      ],
+      "imageId": "spinning-top",
+      "src": "img/spinning-top.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "луже",
+      "wordIds": [
+        "later-луже"
+      ],
+      "baseWord": "лужа",
+      "baseWordIds": [
+        "s-лужа",
+        "later-лужа"
+      ],
+      "imageId": "puddle",
+      "src": "img/puddle.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "лыжах",
+      "wordIds": [
+        "later-лыжах"
+      ],
+      "baseWord": "лыжи",
+      "baseWordIds": [
+        "s-лыжи",
+        "later-лыжи"
+      ],
+      "imageId": "skis",
+      "src": "img/skis.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "чашке",
+      "wordIds": [
+        "later-чашке"
+      ],
+      "baseWord": "чашка",
+      "baseWordIds": [
+        "s-чашка",
+        "later-чашка"
+      ],
+      "imageId": "cup",
+      "src": "img/cup.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "чашкой",
+      "wordIds": [
+        "later-чашкой"
+      ],
+      "baseWord": "чашка",
+      "baseWordIds": [
+        "s-чашка",
+        "later-чашка"
+      ],
+      "imageId": "cup",
+      "src": "img/cup.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "жука",
+      "wordIds": [
+        "later-жука"
+      ],
+      "baseWord": "жук",
+      "baseWordIds": [
+        "later-жук"
+      ],
+      "imageId": "beetle",
+      "src": "img/beetle.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "кольце",
+      "wordIds": [
+        "later-кольце"
+      ],
+      "baseWord": "кольцо",
+      "baseWordIds": [
+        "later-кольцо"
+      ],
+      "imageId": "ring",
+      "src": "img/ring.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "ручья",
+      "wordIds": [
+        "later-ручья"
+      ],
+      "baseWord": "ручей",
+      "baseWordIds": [
+        "later-ручей"
+      ],
+      "imageId": "stream",
+      "src": "img/stream.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "ручью",
+      "wordIds": [
+        "later-ручью"
+      ],
+      "baseWord": "ручей",
+      "baseWordIds": [
+        "later-ручей"
+      ],
+      "imageId": "stream",
+      "src": "img/stream.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "крюке",
+      "wordIds": [
+        "later-крюке"
+      ],
+      "baseWord": "крюк",
+      "baseWordIds": [
+        "later-крюк"
+      ],
+      "imageId": "metal-hook",
+      "src": "img/metal-hook.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "лейку",
+      "wordIds": [
+        "later-лейку"
+      ],
+      "baseWord": "лейка",
+      "baseWordIds": [
+        "later-лейка"
+      ],
+      "imageId": "watering-can",
+      "src": "img/watering-can.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "лейке",
+      "wordIds": [
+        "later-лейке"
+      ],
+      "baseWord": "лейка",
+      "baseWordIds": [
+        "later-лейка"
+      ],
+      "imageId": "watering-can",
+      "src": "img/watering-can.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "ветку",
+      "wordIds": [
+        "later-ветку"
+      ],
+      "baseWord": "ветка",
+      "baseWordIds": [
+        "later-ветка"
+      ],
+      "imageId": "branch",
+      "src": "img/branch.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "камня",
+      "wordIds": [
+        "later-камня"
+      ],
+      "baseWord": "камень",
+      "baseWordIds": [
+        "later-камень"
+      ],
+      "imageId": "stone",
+      "src": "img/stone.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "доску",
+      "wordIds": [
+        "later-доску"
+      ],
+      "baseWord": "доска",
+      "baseWordIds": [
+        "later-доска"
+      ],
+      "imageId": "wood-plank",
+      "src": "img/wood-plank.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "стулом",
+      "wordIds": [
+        "later-стулом"
+      ],
+      "baseWord": "стул",
+      "baseWordIds": [
+        "later-стул"
+      ],
+      "imageId": "chair",
+      "src": "img/chair.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "мишке",
+      "wordIds": [
+        "later-мишке"
+      ],
+      "baseWord": "мишка",
+      "baseWordIds": [
+        "later-мишка"
+      ],
+      "imageId": "teddy",
+      "src": "img/teddy.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "кармане",
+      "wordIds": [
+        "later-кармане"
+      ],
+      "baseWord": "карман",
+      "baseWordIds": [
+        "later-карман"
+      ],
+      "imageId": "pocket",
+      "src": "img/pocket.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "заборе",
+      "wordIds": [
+        "later-заборе"
+      ],
+      "baseWord": "забор",
+      "baseWordIds": [
+        "later-забор"
+      ],
+      "imageId": "fence",
+      "src": "img/fence.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "забора",
+      "wordIds": [
+        "later-забора"
+      ],
+      "baseWord": "забор",
+      "baseWordIds": [
+        "later-забор"
+      ],
+      "imageId": "fence",
+      "src": "img/fence.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "кошку",
+      "wordIds": [
+        "later-кошку"
+      ],
+      "baseWord": "кошка",
+      "baseWordIds": [
+        "later-кошка"
+      ],
+      "imageId": "house-cat",
+      "src": "img/house-cat.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "следам",
+      "wordIds": [
+        "later-следам"
+      ],
+      "baseWord": "следы",
+      "baseWordIds": [
+        "later-следы"
+      ],
+      "imageId": "pawprints",
+      "src": "img/pawprints.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "следов",
+      "wordIds": [
+        "later-следов"
+      ],
+      "baseWord": "следы",
+      "baseWordIds": [
+        "later-следы"
+      ],
+      "imageId": "pawprints",
+      "src": "img/pawprints.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "тропе",
+      "wordIds": [
+        "later-тропе"
+      ],
+      "baseWord": "тропа",
+      "baseWordIds": [
+        "later-тропа"
+      ],
+      "imageId": "footpath",
+      "src": "img/footpath.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "тропы",
+      "wordIds": [
+        "later-тропы"
+      ],
+      "baseWord": "тропа",
+      "baseWordIds": [
+        "later-тропа"
+      ],
+      "imageId": "footpath",
+      "src": "img/footpath.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    },
+    {
+      "word": "корзине",
+      "wordIds": [
+        "later-корзине"
+      ],
+      "baseWord": "корзина",
+      "baseWordIds": [
+        "later-корзина"
+      ],
+      "imageId": "basket",
+      "src": "img/basket.svg",
+      "use": "text-only",
+      "condition": "Только если текст обозначает тот же предмет или вид; не использовать как отдельную загадку."
+    }
+  ],
+  "contextOnly": [
+    {
+      "word": "мама",
+      "wordIds": [
+        "s-мама",
+        "early-мама",
+        "mid-мама",
+        "later-мама"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "рама",
+      "wordIds": [
+        "s-рама",
+        "early-рама"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "лили",
+      "wordIds": [
+        "s-лили"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "мыла",
+      "wordIds": [
+        "s-мыла",
+        "early-мыла"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "мила",
+      "wordIds": [
+        "s-мила",
+        "early-мила",
+        "later-мила"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "носы",
+      "wordIds": [
+        "s-носы",
+        "mid-носы"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "папа",
+      "wordIds": [
+        "s-папа",
+        "mid-папа",
+        "later-папа"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "пума",
+      "wordIds": [
+        "s-пума",
+        "mid-пума"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "пумы",
+      "wordIds": [
+        "s-пумы"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "вата",
+      "wordIds": [
+        "s-вата",
+        "mid-вата"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "вода",
+      "wordIds": [
+        "s-вода",
+        "mid-вода",
+        "later-вода"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "вещество или блюдо нельзя надёжно отличить только по сосуду либо цвету"
+    },
+    {
+      "word": "дома",
+      "wordIds": [
+        "s-дома",
+        "mid-дома",
+        "later-дома"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "косы",
+      "wordIds": [
+        "s-косы",
+        "mid-косы"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "ус",
+      "wordIds": [
+        "s-ус",
+        "mid-ус"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "лук",
+      "wordIds": [
+        "s-лук",
+        "mid-лук"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "сок",
+      "wordIds": [
+        "s-сок",
+        "mid-сок",
+        "later-сок"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "вещество или блюдо нельзя надёжно отличить только по сосуду либо цвету"
+    },
+    {
+      "word": "дым",
+      "wordIds": [
+        "s-дым",
+        "mid-дым"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "мох",
+      "wordIds": [
+        "s-мох"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "бак",
+      "wordIds": [
+        "s-бак"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "салат",
+      "wordIds": [
+        "s-салат",
+        "mid-салат"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "вещество или блюдо нельзя надёжно отличить только по сосуду либо цвету"
+    },
+    {
+      "word": "крот",
+      "wordIds": [
+        "s-крот",
+        "mid-крот"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "кран",
+      "wordIds": [
+        "s-кран",
+        "mid-кран"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "снопы",
+      "wordIds": [
+        "s-снопы"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "марка",
+      "wordIds": [
+        "s-марка"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "мера",
+      "wordIds": [
+        "s-мера"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "вера",
+      "wordIds": [
+        "s-вера"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "лето",
+      "wordIds": [
+        "s-лето",
+        "mid-лето"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "дети",
+      "wordIds": [
+        "s-дети"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "мёд",
+      "wordIds": [
+        "s-мёд",
+        "mid-мёд"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "вещество или блюдо нельзя надёжно отличить только по сосуду либо цвету"
+    },
+    {
+      "word": "лён",
+      "wordIds": [
+        "s-лён",
+        "mid-лён"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "люк",
+      "wordIds": [
+        "s-люк",
+        "mid-люк"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "мята",
+      "wordIds": [
+        "s-мята",
+        "mid-мята"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "няня",
+      "wordIds": [
+        "s-няня",
+        "mid-няня"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "день",
+      "wordIds": [
+        "s-день",
+        "mid-день"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "тень",
+      "wordIds": [
+        "s-тень",
+        "mid-тень"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "соль",
+      "wordIds": [
+        "s-соль",
+        "mid-соль"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "вещество или блюдо нельзя надёжно отличить только по сосуду либо цвету"
+    },
+    {
+      "word": "ноль",
+      "wordIds": [
+        "s-ноль"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "окунь",
+      "wordIds": [
+        "s-окунь",
+        "mid-окунь"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "июнь",
+      "wordIds": [
+        "s-июнь"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "жара",
+      "wordIds": [
+        "s-жара"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "шар",
+      "wordIds": [
+        "s-шар",
+        "later-шар"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "школа",
+      "wordIds": [
+        "s-школа",
+        "later-школа"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "луч",
+      "wordIds": [
+        "s-луч",
+        "later-луч"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "чек",
+      "wordIds": [
+        "s-чек"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "грач",
+      "wordIds": [
+        "s-грач"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "лещ",
+      "wordIds": [
+        "s-лещ"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "цех",
+      "wordIds": [
+        "s-цех"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "овец",
+      "wordIds": [
+        "s-овец"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "бой",
+      "wordIds": [
+        "s-бой"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "май",
+      "wordIds": [
+        "s-май"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "музей",
+      "wordIds": [
+        "s-музей"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "малыши",
+      "wordIds": [
+        "s-малыши"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "роща",
+      "wordIds": [
+        "s-роща",
+        "later-роща"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "чай",
+      "wordIds": [
+        "s-чай",
+        "later-чай"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "вещество или блюдо нельзя надёжно отличить только по сосуду либо цвету"
+    },
+    {
+      "word": "чудо",
+      "wordIds": [
+        "s-чудо",
+        "later-чудо"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "щука",
+      "wordIds": [
+        "s-щука",
+        "later-щука"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "лины",
+      "wordIds": [
+        "mid-лины"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "милы",
+      "wordIds": [
+        "mid-милы",
+        "later-милы"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "бобы",
+      "wordIds": [
+        "mid-бобы"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "мамы",
+      "wordIds": [
+        "mid-мамы",
+        "later-мамы"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "папы",
+      "wordIds": [
+        "mid-папы"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "нины",
+      "wordIds": [
+        "mid-нины",
+        "later-нины"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "ос",
+      "wordIds": [
+        "mid-ос"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "пол",
+      "wordIds": [
+        "mid-пол"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "леса",
+      "wordIds": [
+        "mid-леса"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "рябины",
+      "wordIds": [
+        "mid-рябины"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "жало",
+      "wordIds": [
+        "later-жало"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "сад",
+      "wordIds": [
+        "later-сад"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "дуб",
+      "wordIds": [
+        "later-дуб"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "жар",
+      "wordIds": [
+        "later-жар"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "лучи",
+      "wordIds": [
+        "later-лучи"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "лучик",
+      "wordIds": [
+        "later-лучик"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "полу",
+      "wordIds": [
+        "later-полу"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "обед",
+      "wordIds": [
+        "later-обед"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "рой",
+      "wordIds": [
+        "later-рой"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "край",
+      "wordIds": [
+        "later-край"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "краю",
+      "wordIds": [
+        "later-краю"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "дача",
+      "wordIds": [
+        "later-дача"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "дачей",
+      "wordIds": [
+        "later-дачей"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "рощей",
+      "wordIds": [
+        "later-рощей"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "снег",
+      "wordIds": [
+        "later-снег"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "уж",
+      "wordIds": [
+        "later-уж"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "пруду",
+      "wordIds": [
+        "later-пруду"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "щуки",
+      "wordIds": [
+        "later-щуки"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "пятно",
+      "wordIds": [
+        "later-пятно"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "боку",
+      "wordIds": [
+        "later-боку"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "сон",
+      "wordIds": [
+        "later-сон"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "двор",
+      "wordIds": [
+        "later-двор"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "дворе",
+      "wordIds": [
+        "later-дворе"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "звон",
+      "wordIds": [
+        "later-звон"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "дедушка",
+      "wordIds": [
+        "later-дедушка"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "дед",
+      "wordIds": [
+        "later-дед"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    },
+    {
+      "word": "полстакана",
+      "wordIds": [
+        "later-полстакана"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "вещество или блюдо нельзя надёжно отличить только по сосуду либо цвету"
+    },
+    {
+      "word": "сока",
+      "wordIds": [
+        "later-сока"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "вещество или блюдо нельзя надёжно отличить только по сосуду либо цвету"
+    },
+    {
+      "word": "билет",
+      "wordIds": [
+        "later-билет"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "дачу",
+      "wordIds": [
+        "later-дачу"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "для выбора нужен контекст назначения, документа, здания или места"
+    },
+    {
+      "word": "слух",
+      "wordIds": [
+        "later-слух"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "вид",
+      "wordIds": [
+        "later-вид"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "светлое",
+      "wordIds": [
+        "later-светлое"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "горошину",
+      "wordIds": [
+        "later-горошину"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "землю",
+      "wordIds": [
+        "later-землю"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "похожие виды, природный материал или сырьё имеют общие внешние признаки"
+    },
+    {
+      "word": "носик",
+      "wordIds": [
+        "later-носик"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "след",
+      "wordIds": [
+        "later-след"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "крыльца",
+      "wordIds": [
+        "later-крыльца"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "снегу",
+      "wordIds": [
+        "later-снегу"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "комок",
+      "wordIds": [
+        "later-комок"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "снега",
+      "wordIds": [
+        "later-снега"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "записка",
+      "wordIds": [
+        "later-записка"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "шарики",
+      "wordIds": [
+        "later-шарики"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "записку",
+      "wordIds": [
+        "later-записку"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "ветер",
+      "wordIds": [
+        "later-ветер"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "кора",
+      "wordIds": [
+        "later-кора"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "омонимия, зависимая форма или конкурирующий смысл"
+    },
+    {
+      "word": "кленовый",
+      "wordIds": [
+        "later-кленовый"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "явление, состояние, время, звук или действие распознаются по ситуации"
+    },
+    {
+      "word": "друзья",
+      "wordIds": [
+        "later-друзья"
+      ],
+      "use": "context-only",
+      "standaloneArtRequired": false,
+      "reason": "роль, отношения или имя не считываются по внешнему виду"
+    }
+  ]
+}

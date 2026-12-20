@@ -1,0 +1,20 @@
+/* Shared palette for inline SVG. No colour is required to distinguish shapes. */
+:root {
+  --rw-art-ink: #203b43;
+  --rw-art-sea: #72c7c3;
+  --rw-art-gold: #ffd071;
+  --rw-art-red: #f79581;
+  --rw-art-green: #97c986;
+  --rw-art-blue: #93bddc;
+  --rw-art-lilac: #b9a2d4;
+  --rw-art-cream: #fff0c8;
+  --rw-art-brown: #c59a72;
+  --rw-art-width: 3.2;
+}
+/* Apply rw-art-ink to a container or inline SVG itself. */
+.rw-art-ink svg, svg.rw-art-ink { stroke: #000; stroke-width: 1.8; }
+.rw-art-ink svg *, svg.rw-art-ink * { fill: none; }
+.ink .rw-new-art,.sheet.ink .rw-new-art,[data-mode=ink] .rw-new-art { stroke:#000; stroke-width:1.8; }
+.ink .rw-new-art *,.sheet.ink .rw-new-art *,[data-mode=ink] .rw-new-art * { fill:none; }
+.rw-play-image > .rw-new-art { display:block; width:auto; height:clamp(72px,20vw,124px); max-width:100%; }
+.sheet-picture > .rw-new-art { height:100%; width:100%; }

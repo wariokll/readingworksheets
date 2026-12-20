@@ -1,0 +1,1811 @@
+{
+ "schema": 1,
+ "dictionaryRecords": 738,
+ "uniqueForms": 580,
+ "counts": {
+  "not-an-isolated-picture-prompt": 282,
+  "context-only": 114,
+  "frame": 140,
+  "form-in-text": 44
+ },
+ "frames": [
+  {
+   "word": "лама",
+   "wordIds": [
+    "s-лама",
+    "early-лама"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "луна",
+   "wordIds": [
+    "s-луна",
+    "early-луна",
+    "later-луна"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "нора",
+   "wordIds": [
+    "s-нора",
+    "early-нора"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "сани",
+   "wordIds": [
+    "s-сани",
+    "mid-сани",
+    "later-сани"
+   ],
+   "formsInText": {
+    "санки": [
+     "later-санки"
+    ]
+   }
+  },
+  {
+   "word": "розы",
+   "wordIds": [
+    "s-розы",
+    "mid-розы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "лиса",
+   "wordIds": [
+    "s-лиса",
+    "mid-лиса"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ваза",
+   "wordIds": [
+    "s-ваза",
+    "mid-ваза"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ива",
+   "wordIds": [
+    "s-ива",
+    "mid-ива"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ивы",
+   "wordIds": [
+    "mid-ивы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "сова",
+   "wordIds": [
+    "s-сова",
+    "mid-сова"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "совы",
+   "wordIds": [
+    "s-совы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "дыни",
+   "wordIds": [
+    "s-дыни",
+    "mid-дыни"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "нога",
+   "wordIds": [
+    "s-нога",
+    "mid-нога"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ноги",
+   "wordIds": [
+    "mid-ноги"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "рука",
+   "wordIds": [
+    "s-рука",
+    "mid-рука"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "губы",
+   "wordIds": [
+    "s-губы",
+    "mid-губы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "муха",
+   "wordIds": [
+    "s-муха",
+    "mid-муха"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "мухи",
+   "wordIds": [
+    "mid-мухи"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ухо",
+   "wordIds": [
+    "s-ухо",
+    "mid-ухо"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "дом",
+   "wordIds": [
+    "s-дом",
+    "mid-дом",
+    "later-дом"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "сом",
+   "wordIds": [
+    "s-сом",
+    "mid-сом"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "мак",
+   "wordIds": [
+    "s-мак",
+    "mid-мак",
+    "later-мак"
+   ],
+   "formsInText": {
+    "мака": [
+     "mid-мака"
+    ],
+    "маке": [
+     "later-маке"
+    ]
+   }
+  },
+  {
+   "word": "кот",
+   "wordIds": [
+    "s-кот",
+    "mid-кот",
+    "later-кот"
+   ],
+   "formsInText": {
+    "кота": [
+     "mid-кота",
+     "later-кота"
+    ]
+   }
+  },
+  {
+   "word": "нос",
+   "wordIds": [
+    "s-нос",
+    "mid-нос",
+    "later-нос"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "сыр",
+   "wordIds": [
+    "s-сыр"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "рак",
+   "wordIds": [
+    "s-рак",
+    "mid-рак"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "суп",
+   "wordIds": [
+    "s-суп",
+    "later-суп"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "кит",
+   "wordIds": [
+    "s-кит"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "лимон",
+   "wordIds": [
+    "s-лимон",
+    "mid-лимон"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "банан",
+   "wordIds": [
+    "s-банан",
+    "mid-банан"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "диван",
+   "wordIds": [
+    "s-диван",
+    "mid-диван"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "вагон",
+   "wordIds": [
+    "s-вагон",
+    "mid-вагон",
+    "later-вагон"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "бутон",
+   "wordIds": [
+    "s-бутон",
+    "mid-бутон"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "стол",
+   "wordIds": [
+    "s-стол",
+    "mid-стол",
+    "later-стол"
+   ],
+   "formsInText": {
+    "стола": [
+     "mid-стола"
+    ],
+    "столе": [
+     "later-столе"
+    ],
+    "столом": [
+     "later-столом"
+    ]
+   }
+  },
+  {
+   "word": "слон",
+   "wordIds": [
+    "s-слон",
+    "mid-слон"
+   ],
+   "formsInText": {
+    "слона": [
+     "mid-слона"
+    ]
+   }
+  },
+  {
+   "word": "слива",
+   "wordIds": [
+    "s-слива"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "сумка",
+   "wordIds": [
+    "s-сумка",
+    "mid-сумка",
+    "later-сумка"
+   ],
+   "formsInText": {
+    "сумку": [
+     "later-сумку"
+    ]
+   }
+  },
+  {
+   "word": "лампа",
+   "wordIds": [
+    "s-лампа",
+    "mid-лампа"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "булка",
+   "wordIds": [
+    "s-булка",
+    "mid-булка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "полка",
+   "wordIds": [
+    "s-полка",
+    "mid-полка"
+   ],
+   "formsInText": {
+    "полке": [
+     "later-полке"
+    ]
+   }
+  },
+  {
+   "word": "банка",
+   "wordIds": [
+    "s-банка",
+    "mid-банка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "мост",
+   "wordIds": [
+    "s-мост",
+    "mid-мост",
+    "later-мост"
+   ],
+   "formsInText": {
+    "моста": [
+     "mid-моста"
+    ],
+    "мосту": [
+     "later-мосту"
+    ]
+   }
+  },
+  {
+   "word": "куст",
+   "wordIds": [
+    "s-куст",
+    "mid-куст",
+    "later-куст"
+   ],
+   "formsInText": {
+    "кусту": [
+     "mid-кусту",
+     "later-кусту"
+    ],
+    "кустом": [
+     "later-кустом"
+    ]
+   }
+  },
+  {
+   "word": "лист",
+   "wordIds": [
+    "s-лист",
+    "mid-лист",
+    "later-лист"
+   ],
+   "formsInText": {
+    "листа": [
+     "later-листа"
+    ],
+    "листом": [
+     "later-листом"
+    ],
+    "листок": [
+     "later-листок"
+    ]
+   }
+  },
+  {
+   "word": "торт",
+   "wordIds": [
+    "s-торт",
+    "mid-торт"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "бант",
+   "wordIds": [
+    "s-бант",
+    "mid-бант"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "хвост",
+   "wordIds": [
+    "s-хвост",
+    "mid-хвост"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "лес",
+   "wordIds": [
+    "s-лес",
+    "mid-лес"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "мел",
+   "wordIds": [
+    "s-мел",
+    "mid-мел"
+   ],
+   "formsInText": {
+    "мелок": [
+     "later-мелок"
+    ]
+   }
+  },
+  {
+   "word": "лев",
+   "wordIds": [
+    "s-лев",
+    "mid-лев"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "берёза",
+   "wordIds": [
+    "s-берёза",
+    "mid-берёза"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "юла",
+   "wordIds": [
+    "s-юла",
+    "mid-юла"
+   ],
+   "formsInText": {
+    "юлу": [
+     "mid-юлу"
+    ]
+   }
+  },
+  {
+   "word": "салют",
+   "wordIds": [
+    "s-салют",
+    "mid-салют"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "яма",
+   "wordIds": [
+    "s-яма",
+    "mid-яма"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ямы",
+   "wordIds": [
+    "mid-ямы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "рябина",
+   "wordIds": [
+    "s-рябина",
+    "mid-рябина"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "конь",
+   "wordIds": [
+    "s-конь",
+    "mid-конь"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "гусь",
+   "wordIds": [
+    "s-гусь",
+    "mid-гусь"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ёж",
+   "wordIds": [
+    "s-ёж"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "лужа",
+   "wordIds": [
+    "s-лужа",
+    "later-лужа"
+   ],
+   "formsInText": {
+    "луже": [
+     "later-луже"
+    ]
+   }
+  },
+  {
+   "word": "лужи",
+   "wordIds": [
+    "later-лужи"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "шапка",
+   "wordIds": [
+    "s-шапка",
+    "later-шапка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "мяч",
+   "wordIds": [
+    "s-мяч",
+    "later-мяч"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "плащ",
+   "wordIds": [
+    "s-плащ",
+    "later-плащ"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "щит",
+   "wordIds": [
+    "s-щит"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "цепь",
+   "wordIds": [
+    "s-цепь"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "лицо",
+   "wordIds": [
+    "s-лицо",
+    "later-лицо"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "зайка",
+   "wordIds": [
+    "s-зайка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "жираф",
+   "wordIds": [
+    "s-жираф"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "мыши",
+   "wordIds": [
+    "s-мыши"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ежи",
+   "wordIds": [
+    "s-ежи",
+    "later-ежи"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "лыжи",
+   "wordIds": [
+    "s-лыжи",
+    "later-лыжи"
+   ],
+   "formsInText": {
+    "лыжах": [
+     "later-лыжах"
+    ]
+   }
+  },
+  {
+   "word": "чашка",
+   "wordIds": [
+    "s-чашка",
+    "later-чашка"
+   ],
+   "formsInText": {
+    "чашке": [
+     "later-чашке"
+    ],
+    "чашкой": [
+     "later-чашкой"
+    ]
+   }
+  },
+  {
+   "word": "чашки",
+   "wordIds": [
+    "later-чашки"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "часы",
+   "wordIds": [
+    "s-часы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "чайник",
+   "wordIds": [
+    "s-чайник"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "чулок",
+   "wordIds": [
+    "s-чулок",
+    "later-чулок"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "фара",
+   "wordIds": [
+    "mid-фара"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "бусы",
+   "wordIds": [
+    "mid-бусы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ноты",
+   "wordIds": [
+    "mid-ноты"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "хобот",
+   "wordIds": [
+    "mid-хобот"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "жук",
+   "wordIds": [
+    "later-жук"
+   ],
+   "formsInText": {
+    "жука": [
+     "later-жука"
+    ]
+   }
+  },
+  {
+   "word": "жаба",
+   "wordIds": [
+    "later-жаба"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "шуба",
+   "wordIds": [
+    "later-шуба"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "окна",
+   "wordIds": [
+    "later-окна"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ключ",
+   "wordIds": [
+    "later-ключ"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "щётка",
+   "wordIds": [
+    "later-щётка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ложка",
+   "wordIds": [
+    "later-ложка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "овца",
+   "wordIds": [
+    "later-овца"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "кольцо",
+   "wordIds": [
+    "later-кольцо"
+   ],
+   "formsInText": {
+    "кольце": [
+     "later-кольце"
+    ]
+   }
+  },
+  {
+   "word": "рот",
+   "wordIds": [
+    "later-рот"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ручей",
+   "wordIds": [
+    "later-ручей"
+   ],
+   "formsInText": {
+    "ручья": [
+     "later-ручья"
+    ],
+    "ручью": [
+     "later-ручью"
+    ]
+   }
+  },
+  {
+   "word": "шишки",
+   "wordIds": [
+    "later-шишки"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "сосны",
+   "wordIds": [
+    "later-сосны"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "туча",
+   "wordIds": [
+    "later-туча"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "двери",
+   "wordIds": [
+    "later-двери"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "куклы",
+   "wordIds": [
+    "later-куклы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "рюкзак",
+   "wordIds": [
+    "later-рюкзак"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "пёс",
+   "wordIds": [
+    "later-пёс"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "утка",
+   "wordIds": [
+    "later-утка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "шарф",
+   "wordIds": [
+    "later-шарф"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "крюк",
+   "wordIds": [
+    "later-крюк"
+   ],
+   "formsInText": {
+    "крюке": [
+     "later-крюке"
+    ]
+   }
+  },
+  {
+   "word": "вешалка",
+   "wordIds": [
+    "later-вешалка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "цветок",
+   "wordIds": [
+    "later-цветок"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "окно",
+   "wordIds": [
+    "later-окно"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "лейка",
+   "wordIds": [
+    "later-лейка"
+   ],
+   "formsInText": {
+    "лейку": [
+     "later-лейку"
+    ],
+    "лейке": [
+     "later-лейке"
+    ]
+   }
+  },
+  {
+   "word": "веник",
+   "wordIds": [
+    "later-веник"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "полено",
+   "wordIds": [
+    "later-полено"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "бубен",
+   "wordIds": [
+    "later-бубен"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "кораблик",
+   "wordIds": [
+    "later-кораблик"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ведро",
+   "wordIds": [
+    "later-ведро"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "орех",
+   "wordIds": [
+    "later-орех"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "ветка",
+   "wordIds": [
+    "later-ветка"
+   ],
+   "formsInText": {
+    "ветку": [
+     "later-ветку"
+    ]
+   }
+  },
+  {
+   "word": "дождь",
+   "wordIds": [
+    "later-дождь"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "камень",
+   "wordIds": [
+    "later-камень"
+   ],
+   "formsInText": {
+    "камня": [
+     "later-камня"
+    ]
+   }
+  },
+  {
+   "word": "доска",
+   "wordIds": [
+    "later-доска"
+   ],
+   "formsInText": {
+    "доску": [
+     "later-доску"
+    ]
+   }
+  },
+  {
+   "word": "кувшин",
+   "wordIds": [
+    "later-кувшин"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "стакан",
+   "wordIds": [
+    "later-стакан"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "стул",
+   "wordIds": [
+    "later-стул"
+   ],
+   "formsInText": {
+    "стулом": [
+     "later-стулом"
+    ]
+   }
+  },
+  {
+   "word": "поезд",
+   "wordIds": [
+    "later-поезд"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "мишка",
+   "wordIds": [
+    "later-мишка"
+   ],
+   "formsInText": {
+    "мишке": [
+     "later-мишке"
+    ]
+   }
+  },
+  {
+   "word": "кукла",
+   "wordIds": [
+    "later-кукла"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "стулья",
+   "wordIds": [
+    "later-стулья"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "карман",
+   "wordIds": [
+    "later-карман"
+   ],
+   "formsInText": {
+    "кармане": [
+     "later-кармане"
+    ]
+   }
+  },
+  {
+   "word": "колокольчик",
+   "wordIds": [
+    "later-колокольчик"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "зерно",
+   "wordIds": [
+    "later-зерно"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "росток",
+   "wordIds": [
+    "later-росток"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "лапы",
+   "wordIds": [
+    "later-лапы"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "забор",
+   "wordIds": [
+    "later-забор"
+   ],
+   "formsInText": {
+    "заборе": [
+     "later-заборе"
+    ],
+    "забора": [
+     "later-забора"
+    ]
+   }
+  },
+  {
+   "word": "кошка",
+   "wordIds": [
+    "later-кошка"
+   ],
+   "formsInText": {
+    "кошку": [
+     "later-кошку"
+    ]
+   }
+  },
+  {
+   "word": "сорока",
+   "wordIds": [
+    "later-сорока"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "следы",
+   "wordIds": [
+    "later-следы"
+   ],
+   "formsInText": {
+    "следам": [
+     "later-следам"
+    ],
+    "следов": [
+     "later-следов"
+    ]
+   }
+  },
+  {
+   "word": "тропа",
+   "wordIds": [
+    "later-тропа"
+   ],
+   "formsInText": {
+    "тропе": [
+     "later-тропе"
+    ],
+    "тропы": [
+     "later-тропы"
+    ]
+   }
+  },
+  {
+   "word": "дверь",
+   "wordIds": [
+    "later-дверь"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "стрелка",
+   "wordIds": [
+    "later-стрелка"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "стрелки",
+   "wordIds": [
+    "later-стрелки"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "корзина",
+   "wordIds": [
+    "later-корзина"
+   ],
+   "formsInText": {
+    "корзине": [
+     "later-корзине"
+    ]
+   }
+  },
+  {
+   "word": "груши",
+   "wordIds": [
+    "later-груши"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "плотик",
+   "wordIds": [
+    "later-плотик"
+   ],
+   "formsInText": {}
+  },
+  {
+   "word": "парус",
+   "wordIds": [
+    "later-парус"
+   ],
+   "formsInText": {}
+  }
+ ],
+ "classByForm": {
+  "а": "not-an-isolated-picture-prompt",
+  "о": "not-an-isolated-picture-prompt",
+  "у": "not-an-isolated-picture-prompt",
+  "ау": "not-an-isolated-picture-prompt",
+  "уа": "not-an-isolated-picture-prompt",
+  "ы": "not-an-isolated-picture-prompt",
+  "и": "not-an-isolated-picture-prompt",
+  "э": "not-an-isolated-picture-prompt",
+  "ма": "not-an-isolated-picture-prompt",
+  "мо": "not-an-isolated-picture-prompt",
+  "му": "not-an-isolated-picture-prompt",
+  "мы": "not-an-isolated-picture-prompt",
+  "ми": "not-an-isolated-picture-prompt",
+  "на": "not-an-isolated-picture-prompt",
+  "но": "not-an-isolated-picture-prompt",
+  "ну": "not-an-isolated-picture-prompt",
+  "ны": "not-an-isolated-picture-prompt",
+  "ни": "not-an-isolated-picture-prompt",
+  "ла": "not-an-isolated-picture-prompt",
+  "ло": "not-an-isolated-picture-prompt",
+  "лу": "not-an-isolated-picture-prompt",
+  "лы": "not-an-isolated-picture-prompt",
+  "ли": "not-an-isolated-picture-prompt",
+  "ра": "not-an-isolated-picture-prompt",
+  "ро": "not-an-isolated-picture-prompt",
+  "ру": "not-an-isolated-picture-prompt",
+  "ры": "not-an-isolated-picture-prompt",
+  "ри": "not-an-isolated-picture-prompt",
+  "мама": "context-only",
+  "рама": "context-only",
+  "лама": "frame",
+  "луна": "frame",
+  "нора": "frame",
+  "лили": "context-only",
+  "мыла": "context-only",
+  "мало": "not-an-isolated-picture-prompt",
+  "рано": "not-an-isolated-picture-prompt",
+  "мила": "context-only",
+  "нина": "not-an-isolated-picture-prompt",
+  "сани": "frame",
+  "розы": "frame",
+  "лиса": "frame",
+  "носы": "context-only",
+  "ваза": "frame",
+  "ива": "frame",
+  "сова": "frame",
+  "совы": "frame",
+  "папа": "context-only",
+  "пума": "context-only",
+  "пумы": "context-only",
+  "вата": "context-only",
+  "вода": "context-only",
+  "дыни": "frame",
+  "дома": "context-only",
+  "нога": "frame",
+  "рука": "frame",
+  "косы": "context-only",
+  "губы": "frame",
+  "муха": "frame",
+  "ухо": "frame",
+  "ах": "not-an-isolated-picture-prompt",
+  "ох": "not-an-isolated-picture-prompt",
+  "ух": "not-an-isolated-picture-prompt",
+  "он": "not-an-isolated-picture-prompt",
+  "ус": "context-only",
+  "ум": "not-an-isolated-picture-prompt",
+  "дом": "frame",
+  "сом": "frame",
+  "лук": "context-only",
+  "мак": "frame",
+  "кот": "frame",
+  "сок": "context-only",
+  "нос": "frame",
+  "дым": "context-only",
+  "сыр": "frame",
+  "мох": "context-only",
+  "рак": "frame",
+  "суп": "frame",
+  "бак": "context-only",
+  "кит": "frame",
+  "лимон": "frame",
+  "банан": "frame",
+  "диван": "frame",
+  "вагон": "frame",
+  "бутон": "frame",
+  "салат": "context-only",
+  "стол": "frame",
+  "слон": "frame",
+  "крот": "context-only",
+  "кран": "context-only",
+  "снопы": "context-only",
+  "слива": "frame",
+  "сумка": "frame",
+  "лампа": "frame",
+  "булка": "frame",
+  "полка": "frame",
+  "банка": "frame",
+  "марка": "context-only",
+  "мост": "frame",
+  "куст": "frame",
+  "лист": "frame",
+  "торт": "frame",
+  "бант": "frame",
+  "хвост": "frame",
+  "лес": "frame",
+  "мел": "frame",
+  "лев": "frame",
+  "мера": "context-only",
+  "вера": "context-only",
+  "лето": "context-only",
+  "дети": "context-only",
+  "мёд": "context-only",
+  "лён": "context-only",
+  "нёс": "not-an-isolated-picture-prompt",
+  "вёз": "not-an-isolated-picture-prompt",
+  "берёза": "frame",
+  "люк": "context-only",
+  "юла": "frame",
+  "салют": "frame",
+  "яма": "frame",
+  "мята": "context-only",
+  "няня": "context-only",
+  "рябина": "frame",
+  "конь": "frame",
+  "день": "context-only",
+  "тень": "context-only",
+  "гусь": "frame",
+  "соль": "context-only",
+  "ноль": "context-only",
+  "окунь": "context-only",
+  "июнь": "context-only",
+  "ёж": "frame",
+  "лужа": "frame",
+  "жара": "context-only",
+  "шар": "context-only",
+  "шум": "not-an-isolated-picture-prompt",
+  "шапка": "frame",
+  "школа": "context-only",
+  "луч": "context-only",
+  "мяч": "frame",
+  "чек": "context-only",
+  "грач": "context-only",
+  "лещ": "context-only",
+  "плащ": "frame",
+  "щит": "frame",
+  "цепь": "frame",
+  "цех": "context-only",
+  "лицо": "frame",
+  "овец": "context-only",
+  "мой": "not-an-isolated-picture-prompt",
+  "бой": "context-only",
+  "май": "context-only",
+  "зайка": "frame",
+  "музей": "context-only",
+  "жираф": "frame",
+  "мыши": "frame",
+  "ежи": "frame",
+  "лыжи": "frame",
+  "малыши": "context-only",
+  "чашка": "frame",
+  "роща": "context-only",
+  "часы": "frame",
+  "чайник": "frame",
+  "чай": "context-only",
+  "чудо": "context-only",
+  "щука": "context-only",
+  "ищу": "not-an-isolated-picture-prompt",
+  "чулок": "frame",
+  "са": "not-an-isolated-picture-prompt",
+  "за": "not-an-isolated-picture-prompt",
+  "со": "not-an-isolated-picture-prompt",
+  "зо": "not-an-isolated-picture-prompt",
+  "лины": "context-only",
+  "ва": "not-an-isolated-picture-prompt",
+  "фа": "not-an-isolated-picture-prompt",
+  "во": "not-an-isolated-picture-prompt",
+  "фо": "not-an-isolated-picture-prompt",
+  "фара": "frame",
+  "ивы": "frame",
+  "милы": "context-only",
+  "па": "not-an-isolated-picture-prompt",
+  "ба": "not-an-isolated-picture-prompt",
+  "пу": "not-an-isolated-picture-prompt",
+  "бу": "not-an-isolated-picture-prompt",
+  "бусы": "frame",
+  "бобы": "context-only",
+  "мамы": "context-only",
+  "та": "not-an-isolated-picture-prompt",
+  "да": "not-an-isolated-picture-prompt",
+  "ту": "not-an-isolated-picture-prompt",
+  "ду": "not-an-isolated-picture-prompt",
+  "ноты": "frame",
+  "папы": "context-only",
+  "бо": "not-an-isolated-picture-prompt",
+  "до": "not-an-isolated-picture-prompt",
+  "по": "not-an-isolated-picture-prompt",
+  "ка": "not-an-isolated-picture-prompt",
+  "га": "not-an-isolated-picture-prompt",
+  "ку": "not-an-isolated-picture-prompt",
+  "гу": "not-an-isolated-picture-prompt",
+  "нины": "context-only",
+  "ха": "not-an-isolated-picture-prompt",
+  "хо": "not-an-isolated-picture-prompt",
+  "ху": "not-an-isolated-picture-prompt",
+  "хи": "not-an-isolated-picture-prompt",
+  "сухо": "not-an-isolated-picture-prompt",
+  "мухи": "frame",
+  "ноги": "frame",
+  "го": "not-an-isolated-picture-prompt",
+  "ко": "not-an-isolated-picture-prompt",
+  "ам": "not-an-isolated-picture-prompt",
+  "ом": "not-an-isolated-picture-prompt",
+  "ак": "not-an-isolated-picture-prompt",
+  "ок": "not-an-isolated-picture-prompt",
+  "кота": "form-in-text",
+  "тут": "not-an-isolated-picture-prompt",
+  "там": "not-an-isolated-picture-prompt",
+  "мака": "form-in-text",
+  "ос": "context-only",
+  "мон": "not-an-isolated-picture-prompt",
+  "ман": "not-an-isolated-picture-prompt",
+  "мун": "not-an-isolated-picture-prompt",
+  "сто": "not-an-isolated-picture-prompt",
+  "сло": "not-an-isolated-picture-prompt",
+  "кро": "not-an-isolated-picture-prompt",
+  "кра": "not-an-isolated-picture-prompt",
+  "слона": "form-in-text",
+  "хобот": "frame",
+  "гра": "not-an-isolated-picture-prompt",
+  "стола": "form-in-text",
+  "кусту": "form-in-text",
+  "моста": "form-in-text",
+  "сум": "not-an-isolated-picture-prompt",
+  "пол": "context-only",
+  "бул": "not-an-isolated-picture-prompt",
+  "ле": "not-an-isolated-picture-prompt",
+  "ме": "not-an-isolated-picture-prompt",
+  "ре": "not-an-isolated-picture-prompt",
+  "ве": "not-an-isolated-picture-prompt",
+  "леса": "context-only",
+  "лё": "not-an-isolated-picture-prompt",
+  "мё": "not-an-isolated-picture-prompt",
+  "нё": "not-an-isolated-picture-prompt",
+  "вё": "not-an-isolated-picture-prompt",
+  "не": "not-an-isolated-picture-prompt",
+  "лю": "not-an-isolated-picture-prompt",
+  "ню": "not-an-isolated-picture-prompt",
+  "люба": "not-an-isolated-picture-prompt",
+  "любы": "not-an-isolated-picture-prompt",
+  "несла": "not-an-isolated-picture-prompt",
+  "юлу": "form-in-text",
+  "мя": "not-an-isolated-picture-prompt",
+  "ня": "not-an-isolated-picture-prompt",
+  "ря": "not-an-isolated-picture-prompt",
+  "ямы": "frame",
+  "я": "not-an-isolated-picture-prompt",
+  "рябины": "context-only",
+  "видит": "not-an-isolated-picture-prompt",
+  "е": "not-an-isolated-picture-prompt",
+  "ё": "not-an-isolated-picture-prompt",
+  "жа": "not-an-isolated-picture-prompt",
+  "жо": "not-an-isolated-picture-prompt",
+  "жу": "not-an-isolated-picture-prompt",
+  "жук": "frame",
+  "жаба": "frame",
+  "жало": "context-only",
+  "маке": "form-in-text",
+  "уснул": "not-an-isolated-picture-prompt",
+  "сад": "context-only",
+  "ша": "not-an-isolated-picture-prompt",
+  "шо": "not-an-isolated-picture-prompt",
+  "шу": "not-an-isolated-picture-prompt",
+  "шуба": "frame",
+  "окна": "frame",
+  "дуб": "context-only",
+  "шумит": "not-an-isolated-picture-prompt",
+  "жар": "context-only",
+  "катил": "not-an-isolated-picture-prompt",
+  "чи": "not-an-isolated-picture-prompt",
+  "че": "not-an-isolated-picture-prompt",
+  "оч": "not-an-isolated-picture-prompt",
+  "лучи": "context-only",
+  "лучик": "context-only",
+  "полу": "context-only",
+  "лёг": "not-an-isolated-picture-prompt",
+  "ключ": "frame",
+  "от": "not-an-isolated-picture-prompt",
+  "щи": "not-an-isolated-picture-prompt",
+  "ще": "not-an-isolated-picture-prompt",
+  "щё": "not-an-isolated-picture-prompt",
+  "щётка": "frame",
+  "оли": "not-an-isolated-picture-prompt",
+  "обед": "context-only",
+  "нас": "not-an-isolated-picture-prompt",
+  "лёвы": "not-an-isolated-picture-prompt",
+  "ложка": "frame",
+  "ца": "not-an-isolated-picture-prompt",
+  "цо": "not-an-isolated-picture-prompt",
+  "цу": "not-an-isolated-picture-prompt",
+  "овца": "frame",
+  "кольцо": "frame",
+  "кольце": "form-in-text",
+  "цок": "not-an-isolated-picture-prompt",
+  "ай": "not-an-isolated-picture-prompt",
+  "ой": "not-an-isolated-picture-prompt",
+  "уй": "not-an-isolated-picture-prompt",
+  "твой": "not-an-isolated-picture-prompt",
+  "рой": "context-only",
+  "рот": "frame",
+  "ручей": "frame",
+  "ручья": "form-in-text",
+  "стоит": "not-an-isolated-picture-prompt",
+  "оля": "not-an-isolated-picture-prompt",
+  "вот": "not-an-isolated-picture-prompt",
+  "упал": "not-an-isolated-picture-prompt",
+  "под": "not-an-isolated-picture-prompt",
+  "край": "context-only",
+  "спал": "not-an-isolated-picture-prompt",
+  "краю": "context-only",
+  "листа": "form-in-text",
+  "дрогнул": "not-an-isolated-picture-prompt",
+  "жи": "not-an-isolated-picture-prompt",
+  "ши": "not-an-isolated-picture-prompt",
+  "шишки": "frame",
+  "сосны": "frame",
+  "лежат": "not-an-isolated-picture-prompt",
+  "ча": "not-an-isolated-picture-prompt",
+  "ща": "not-an-isolated-picture-prompt",
+  "ани": "not-an-isolated-picture-prompt",
+  "чашке": "form-in-text",
+  "мятой": "not-an-isolated-picture-prompt",
+  "дача": "context-only",
+  "туча": "frame",
+  "дачей": "context-only",
+  "над": "not-an-isolated-picture-prompt",
+  "рощей": "context-only",
+  "двери": "frame",
+  "лыжах": "form-in-text",
+  "снег": "context-only",
+  "чу": "not-an-isolated-picture-prompt",
+  "щу": "not-an-isolated-picture-prompt",
+  "хочу": "not-an-isolated-picture-prompt",
+  "уж": "context-only",
+  "пруду": "context-only",
+  "щуки": "context-only",
+  "пятно": "context-only",
+  "боку": "context-only",
+  "куклы": "frame",
+  "столом": "form-in-text",
+  "даши": "not-an-isolated-picture-prompt",
+  "рюкзак": "frame",
+  "нём": "not-an-isolated-picture-prompt",
+  "сон": "context-only",
+  "спит": "not-an-isolated-picture-prompt",
+  "дремлет": "not-an-isolated-picture-prompt",
+  "пёс": "frame",
+  "бежит": "not-an-isolated-picture-prompt",
+  "кто": "not-an-isolated-picture-prompt",
+  "двор": "context-only",
+  "дворе": "context-only",
+  "лужи": "frame",
+  "утка": "frame",
+  "плывёт": "not-an-isolated-picture-prompt",
+  "луже": "form-in-text",
+  "где": "not-an-isolated-picture-prompt",
+  "шарф": "frame",
+  "крюк": "frame",
+  "вешалка": "frame",
+  "лена": "not-an-isolated-picture-prompt",
+  "сняла": "not-an-isolated-picture-prompt",
+  "надела": "not-an-isolated-picture-prompt",
+  "висел": "not-an-isolated-picture-prompt",
+  "крюке": "form-in-text",
+  "снял": "not-an-isolated-picture-prompt",
+  "цветок": "frame",
+  "окно": "frame",
+  "лейка": "frame",
+  "взяла": "not-an-isolated-picture-prompt",
+  "лейку": "form-in-text",
+  "лейке": "form-in-text",
+  "веник": "frame",
+  "поник": "not-an-isolated-picture-prompt",
+  "полила": "not-an-isolated-picture-prompt",
+  "что": "not-an-isolated-picture-prompt",
+  "сделала": "not-an-isolated-picture-prompt",
+  "звон": "context-only",
+  "полено": "frame",
+  "тронул": "not-an-isolated-picture-prompt",
+  "бубен": "frame",
+  "слышит": "not-an-isolated-picture-prompt",
+  "звенит": "not-an-isolated-picture-prompt",
+  "раздался": "not-an-isolated-picture-prompt",
+  "тихий": "not-an-isolated-picture-prompt",
+  "листок": "form-in-text",
+  "кораблик": "frame",
+  "сложил": "not-an-isolated-picture-prompt",
+  "ведро": "frame",
+  "взял": "not-an-isolated-picture-prompt",
+  "пустила": "not-an-isolated-picture-prompt",
+  "его": "not-an-isolated-picture-prompt",
+  "ручью": "form-in-text",
+  "из": "not-an-isolated-picture-prompt",
+  "чего": "not-an-isolated-picture-prompt",
+  "был": "not-an-isolated-picture-prompt",
+  "орех": "frame",
+  "чашкой": "form-in-text",
+  "дедушка": "context-only",
+  "прячет": "not-an-isolated-picture-prompt",
+  "угадывает": "not-an-isolated-picture-prompt",
+  "санки": "form-in-text",
+  "столе": "form-in-text",
+  "две": "not-an-isolated-picture-prompt",
+  "чашки": "frame",
+  "дед": "context-only",
+  "спрятал": "not-an-isolated-picture-prompt",
+  "левой": "not-an-isolated-picture-prompt",
+  "подняла": "not-an-isolated-picture-prompt",
+  "её": "not-an-isolated-picture-prompt",
+  "лежал": "not-an-isolated-picture-prompt",
+  "ветка": "frame",
+  "листом": "form-in-text",
+  "дождь": "frame",
+  "идёт": "not-an-isolated-picture-prompt",
+  "качается": "not-an-isolated-picture-prompt",
+  "камень": "frame",
+  "тропе": "form-in-text",
+  "полз": "not-an-isolated-picture-prompt",
+  "закапал": "not-an-isolated-picture-prompt",
+  "юркнул": "not-an-isolated-picture-prompt",
+  "укрыло": "not-an-isolated-picture-prompt",
+  "жука": "form-in-text",
+  "доска": "frame",
+  "сперва": "not-an-isolated-picture-prompt",
+  "потом": "not-an-isolated-picture-prompt",
+  "наконец": "not-an-isolated-picture-prompt",
+  "доску": "form-in-text",
+  "ветку": "form-in-text",
+  "принесла": "not-an-isolated-picture-prompt",
+  "положил": "not-an-isolated-picture-prompt",
+  "поперёк": "not-an-isolated-picture-prompt",
+  "прошла": "not-an-isolated-picture-prompt",
+  "мосту": "form-in-text",
+  "кувшин": "frame",
+  "стакан": "frame",
+  "будешь": "not-an-isolated-picture-prompt",
+  "буду": "not-an-isolated-picture-prompt",
+  "вопрос": "not-an-isolated-picture-prompt",
+  "ответ": "not-an-isolated-picture-prompt",
+  "тима": "not-an-isolated-picture-prompt",
+  "аня": "not-an-isolated-picture-prompt",
+  "только": "not-an-isolated-picture-prompt",
+  "полстакана": "context-only",
+  "наполнила": "not-an-isolated-picture-prompt",
+  "середины": "not-an-isolated-picture-prompt",
+  "сколько": "not-an-isolated-picture-prompt",
+  "сока": "context-only",
+  "попросил": "not-an-isolated-picture-prompt",
+  "билет": "context-only",
+  "стул": "frame",
+  "куда": "not-an-isolated-picture-prompt",
+  "дачу": "context-only",
+  "поезд": "frame",
+  "мишка": "frame",
+  "кукла": "frame",
+  "маша": "not-an-isolated-picture-prompt",
+  "поставила": "not-an-isolated-picture-prompt",
+  "ряд": "not-an-isolated-picture-prompt",
+  "стулья": "frame",
+  "вышел": "not-an-isolated-picture-prompt",
+  "вам": "not-an-isolated-picture-prompt",
+  "дал": "not-an-isolated-picture-prompt",
+  "мишке": "form-in-text",
+  "кому": "not-an-isolated-picture-prompt",
+  "слух": "context-only",
+  "вид": "context-only",
+  "карман": "frame",
+  "кармане": "form-in-text",
+  "полке": "form-in-text",
+  "искала": "not-an-isolated-picture-prompt",
+  "пусто": "not-an-isolated-picture-prompt",
+  "стулом": "form-in-text",
+  "тоже": "not-an-isolated-picture-prompt",
+  "кира": "not-an-isolated-picture-prompt",
+  "сумку": "form-in-text",
+  "то": "not-an-isolated-picture-prompt",
+  "звякнуло": "not-an-isolated-picture-prompt",
+  "заглянула": "not-an-isolated-picture-prompt",
+  "колокольчик": "frame",
+  "услышала": "not-an-isolated-picture-prompt",
+  "зерно": "frame",
+  "росток": "frame",
+  "светлое": "context-only",
+  "ваня": "not-an-isolated-picture-prompt",
+  "нашёл": "not-an-isolated-picture-prompt",
+  "горошину": "context-only",
+  "насыпал": "not-an-isolated-picture-prompt",
+  "землю": "context-only",
+  "туда": "not-an-isolated-picture-prompt",
+  "полил": "not-an-isolated-picture-prompt",
+  "поставил": "not-an-isolated-picture-prompt",
+  "прошло": "not-an-isolated-picture-prompt",
+  "пять": "not-an-isolated-picture-prompt",
+  "дней": "not-an-isolated-picture-prompt",
+  "показался": "not-an-isolated-picture-prompt",
+  "зелёный": "not-an-isolated-picture-prompt",
+  "носик": "context-only",
+  "след": "context-only",
+  "лапы": "frame",
+  "забор": "frame",
+  "кошка": "frame",
+  "сорока": "frame",
+  "выпал": "not-an-isolated-picture-prompt",
+  "крыльца": "context-only",
+  "видны": "not-an-isolated-picture-prompt",
+  "следы": "frame",
+  "соня": "not-an-isolated-picture-prompt",
+  "пошла": "not-an-isolated-picture-prompt",
+  "следам": "form-in-text",
+  "снегу": "context-only",
+  "следов": "form-in-text",
+  "больше": "not-an-isolated-picture-prompt",
+  "нет": "not-an-isolated-picture-prompt",
+  "голову": "not-an-isolated-picture-prompt",
+  "заборе": "form-in-text",
+  "сидела": "not-an-isolated-picture-prompt",
+  "неё": "not-an-isolated-picture-prompt",
+  "комок": "context-only",
+  "снега": "context-only",
+  "увидела": "not-an-isolated-picture-prompt",
+  "кошку": "form-in-text",
+  "мелок": "form-in-text",
+  "записка": "context-only",
+  "тропа": "frame",
+  "дверь": "frame",
+  "стрелка": "frame",
+  "стрелки": "frame",
+  "шарики": "context-only",
+  "ушёл": "not-an-isolated-picture-prompt",
+  "оставил": "not-an-isolated-picture-prompt",
+  "записку": "context-only",
+  "прочла": "not-an-isolated-picture-prompt",
+  "ищи": "not-an-isolated-picture-prompt",
+  "первая": "not-an-isolated-picture-prompt",
+  "была": "not-an-isolated-picture-prompt",
+  "тропы": "form-in-text",
+  "вторая": "not-an-isolated-picture-prompt",
+  "вела": "not-an-isolated-picture-prompt",
+  "кустом": "form-in-text",
+  "ждал": "not-an-isolated-picture-prompt",
+  "него": "not-an-isolated-picture-prompt",
+  "корзина": "frame",
+  "корзине": "form-in-text",
+  "лежали": "not-an-isolated-picture-prompt",
+  "груши": "frame",
+  "одну": "not-an-isolated-picture-prompt",
+  "нине": "not-an-isolated-picture-prompt",
+  "плотик": "frame",
+  "ветер": "context-only",
+  "парус": "frame",
+  "кора": "context-only",
+  "забора": "form-in-text",
+  "бежал": "not-an-isolated-picture-prompt",
+  "нему": "not-an-isolated-picture-prompt",
+  "плыл": "not-an-isolated-picture-prompt",
+  "застрял": "not-an-isolated-picture-prompt",
+  "камня": "form-in-text",
+  "ира": "not-an-isolated-picture-prompt",
+  "длинную": "not-an-isolated-picture-prompt",
+  "лёвка": "not-an-isolated-picture-prompt",
+  "подтолкнул": "not-an-isolated-picture-prompt",
+  "ею": "not-an-isolated-picture-prompt",
+  "ожил": "not-an-isolated-picture-prompt",
+  "нашла": "not-an-isolated-picture-prompt",
+  "кленовый": "context-only",
+  "наполнил": "not-an-isolated-picture-prompt",
+  "друзья": "context-only",
+  "побежали": "not-an-isolated-picture-prompt",
+  "следом": "not-an-isolated-picture-prompt",
+  "когда": "not-an-isolated-picture-prompt",
+  "поставили": "not-an-isolated-picture-prompt"
+ }
+}

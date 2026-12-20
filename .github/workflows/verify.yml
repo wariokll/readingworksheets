@@ -1,0 +1,19 @@
+name: Offline worksheet checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/validate.js
+      - run: node tests/check_final_art.js
+      - run: node tests/check_audio.js
+      - run: node tests/check_listen.js .
+      - run: python3 tools/standalone.py /tmp/Reading-offline.html
